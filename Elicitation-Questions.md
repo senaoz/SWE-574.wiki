@@ -1,6 +1,19 @@
 # Mobile Application Development Questions
 
 ## 0. What new features should be added?
+*Improve* 
+User history: 
+Profile based need match:
+Commenting:
+New Badges: "new talent", etc.
+Achivements
+*Addition* 
+Multi-location
+Offers with gross and net hours
+Interests when sign-up
+
+
+
 ## 1. Platform Requirements
 What are the minimum OS versions to support (e.g., iOS 14+, Android 8+)?
 
