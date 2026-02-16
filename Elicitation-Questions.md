@@ -1,5 +1,6 @@
 # Mobile Application Development Questions
 
+## 0. What new features should be added?
 ## 1. Platform Requirements
 What are the minimum OS versions to support (e.g., iOS 14+, Android 8+)?
 
