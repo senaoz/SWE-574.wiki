@@ -10,14 +10,15 @@ Project Review for Inheritance
 ## Decisions
 - Mockup will be updated by Ayşenur until 20-Feb
 - New fields when creating offers/needs, will be detailed in the next meeting.
-- SRS will be updated by elicitation questions by Kenan until 20-Feb.
-- SRS is inherited from Yusuf's SWE573 project, terminology check will be made, differences and gaps will be identified by Kenan until 20-Feb.
-- Everybody will check Sena's project, find issues and potential improvements until 20-Feb.
 - There will be at least 2 meetings each week.
 - Next meeting will be on Thursday or Saturday.
 
 
 ## Action Items
+- SRS will be updated by elicitation questions by Kenan until 20-Feb.
+- SRS is inherited from Yusuf's SWE573 project, terminology check will be made, differences and gaps will be identified by Kenan until 20-Feb.
+- Everybody will check Sena's project, find issues and potential improvements until 20-Feb.
+
 # Mockup: 
 - Tags(Interests) will be added to the profile
 - Comments will be added under rating
