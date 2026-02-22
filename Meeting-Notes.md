@@ -1,3 +1,16 @@
+# Meeting 3: 22-Feb-2026
+**Participants:** Yusuf Savaş, Ayşenur Ünal, Sena Öz, Kenan Altunbaş  
+
+## Agenda
+Not assigned issues review
+
+
+## Decisions
+
+
+## Action Items
+
+
 # Meeting 2: 17-Feb-2026
 **Participants:** Yusuf Savaş, Ayşenur Ünal, Sena Öz, Kenan Altunbaş  
 
