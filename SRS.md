@@ -91,8 +91,6 @@ A relational database (MySQL or PostgreSQL) storing user profiles, posts, tags, 
 The application is deployed using Docker, enabling consistent environment setup and portability across different hosting platforms.
 
 
-ADD DIAGRAM HERE
-
 ### 2.2 Product Functions
 At a high level, The Hive provides the following major functional capabilities:
 
