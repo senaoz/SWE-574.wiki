@@ -69,7 +69,6 @@ The primary goals of The Hive are:
 The remainder of this document is organized as follows:
 - Section 2 – Product Overview: Describes the general factors that influence the system and provides contextual information about The Hive.
 - Section 3 – Requirements: Specifies detailed functional and non-functional requirements, including system behavior, constraints, and interfaces.
-- Section 4 – Appendixes: Provides supporting material, such as a glossary, diagrams, and supplementary explanations to aid understanding.
 
 ## 2. Product Overview
 
@@ -470,7 +469,3 @@ The relational schema shall include:
 | **Discussion**              | A forum topic consisting of a title and body where users can comment and converse asynchronously.                                                                                                 |
 | **Event**                   | A forum topic announcing a scheduled happening with date/time and optional location, optionally linked to an Offer or Need.                                                                        |
 
-
-### 4.2 Supporting Information
-
-[Add wireframes, flowcharts, or diagrams as references.]
