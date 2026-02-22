@@ -258,7 +258,6 @@ Each requirement is labeled FR–X for traceability and verification purposes.
 
 - FR–4.1 The system shall allow users creating an Offer to define available time slots using an internal calendar.
 - FR–4.2 A requester viewing the offer shall be able to select one of the available hours for scheduling.
-- FR–4.3 The calendar feature shall not synchronize with any external calendar systems.
 
 **FR–5: Handshake Mechanism**
 
