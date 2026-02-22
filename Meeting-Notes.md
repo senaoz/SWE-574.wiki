@@ -2,13 +2,20 @@
 **Participants:** Yusuf Savaş, Ayşenur Ünal, Sena Öz, Kenan Altunbaş  
 
 ## Agenda
-Not assigned issues review
-
+Issue review
+Assignments
+SRS clarifications
+Possible enhancements
 
 ## Decisions
-
+All issues are assigned to someone
+Android app work will be kicked of on 22-Feb.
+Bugs of backend and frontend for web will be fixed until 24-Feb.
 
 ## Action Items
+All backend bugfixes will be made by Sena until 24-Feb.
+Initial version of android app frontend will be created by Yusuf until 24-Feb. Issue #42
+Few more issues will be created as noted during the class by Kenan until 23-Feb.
 
 
 # Meeting 2: 17-Feb-2026
