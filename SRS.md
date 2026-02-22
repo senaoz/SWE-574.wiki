@@ -322,11 +322,7 @@ Each requirement is labeled FR–X for traceability and verification purposes.
 **FR–14: Active Items Management**
 
 - FR–14.1 The system shall provide a dedicated “Active Items” page for authenticated users to manage ongoing participation.
-- FR–14.2 The Active Items page shall present separate sections/tabs:
-  - My Active Offers
-  - My Active Needs
-  - Applications I Submitted (pending/accepted)
-  - Accepted Participation (exchanges where I’m an accepted participant)
+- FR–14.2 All services that are inactive or active shall present on the profile.
 - FR–14.3 Each item on this page shall show status (Pending, Confirmed/Active, Full), capacity/accepted counts, and quick actions (view, message, cancel/withdraw where applicable).
 - FR–14.4 The Active Items page shall not display expired or completed items; those are available in Archived views.
 
