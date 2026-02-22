@@ -20,5 +20,24 @@ Below are the mockup pages designed with Figma.
 ### ⭐ Rating (After Service Completion)
 - Figma: https://www.figma.com/make/rVmdo1s8XBv22gKHNeVVQR/Rating-page-mockup-design?p=f&t=Ivx5TmwAS09opvc6-0
 
+### 🗺️ Explore Page (Map-based)
+- Figma: https://www.figma.com/make/M8oKPjiL7cjbFEreShjGxy/Map-based-Post-Discovery?t=Budqm6L6ieJ0k6pq-0
+
+---
+
+## 🔁 Core User Flow (Path)
+
+**Path:**  
+1) Home page → click an Offer/Need post  
+2) See detailed post page → click “Message”  
+3) Start chat with post owner  
+4) Handshake (if both sides agree)
+
+**Screens (in order):**
+1. Home Page: https://www.figma.com/make/DpNLF1MxUKO1omUCmjgXxt/Mobile-app-mockups?p=f&t=BgHGyiyu623abdjm-0  
+2. Detailed Post Page: https://www.figma.com/make/1UE7NcsBjijRrSKoqtocgy/Mockup-for-Need-Offer-Screen?p=f&t=1amLh1roc3Sls6k8-0  
+3. Messaging: https://www.figma.com/make/qApt4okYOd2zzvIUwJd6Tg/Messaging-mockup-screen?t=nJmlm6Phsc2zeOPR-0  
+4. Handshake: https://www.figma.com/make/HAn4aGbtPMNdMIz8ncBwPc/Handshake-Speech-Bubble-Mockup?t=uvaPc8KLqm4N4NFT-0
+
 
 
