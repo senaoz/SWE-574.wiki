@@ -70,6 +70,8 @@ LOGIN:
 
 <img width="390" height="696" alt="Ekran Resmi 2026-02-23 ÖS 7 50 59" src="https://github.com/user-attachments/assets/8424a367-b26b-4e3c-b8f5-6ef9166f4362" />
 
-HOME PAGE:
+DETAILED NEED/OFFER POST:
+
+
 
 
