@@ -81,4 +81,7 @@ DETAILED NEED/OFFER POST:
 <img width="424" height="695" alt="Ekran Resmi 2026-02-23 ÖS 7 58 08" src="https://github.com/user-attachments/assets/c584ce31-d2e7-4e70-8481-3551535af92f" />
 
 USER PROFILE:
+<img width="417" height="694" alt="Ekran Resmi 2026-02-23 ÖS 8 06 12" src="https://github.com/user-attachments/assets/5065827a-4a7f-4344-8a84-8496c0ed3fac" />
+
+
 
