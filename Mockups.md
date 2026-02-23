@@ -72,6 +72,8 @@ LOGIN:
 
 DETAILED NEED/OFFER POST:
 
+<img width="446" height="696" alt="Ekran Resmi 2026-02-23 ÖS 7 57 09" src="https://github.com/user-attachments/assets/6818cbfd-0a5a-4d0f-89b8-01854027d09d" />
 
+<img width="422" height="679" alt="Ekran Resmi 2026-02-23 ÖS 7 57 32" src="https://github.com/user-attachments/assets/7dce0349-3539-41cb-a7b7-ad0279497eec" />
 
 
