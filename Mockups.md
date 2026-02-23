@@ -1,4 +1,4 @@
-## 📱 Mobile App Mockups (Figma)
+![alt](url)## 📱 Mobile App Mockups (Figma)
 
 Below are the mockup pages designed with Figma.
 
@@ -52,4 +52,24 @@ Below are the mockup pages designed with Figma.
 2. Detailed Post Page: https://www.figma.com/make/1UE7NcsBjijRrSKoqtocgy/Mockup-for-Need-Offer-Screen?p=f&t=1amLh1roc3Sls6k8-0  
 3. Deal Page: https://www.figma.com/make/HAn4aGbtPMNdMIz8ncBwPc/Handshake-Speech-Bubble-Mockup?p=f&t=vjWTPGwwemnPeqWY-0  
 4. Handshakes Page: https://www.figma.com/make/HAn4aGbtPMNdMIz8ncBwPc/Handshake-Speech-Bubble-Mockup?p=f&t=vjWTPGwwemnPeqWY-0
+
+
+HANDSHAKE:
+<img width="923" height="590" alt="Ekran Resmi 2026-02-23 ÖS 7 33 52" src="https://github.com/user-attachments/assets/ead8a6b8-7472-4d65-a02f-ff02a7c9aa88" />
+<img width="871" height="408" alt="Ekran Resmi 2026-02-23 ÖS 7 34 20" src="https://github.com/user-attachments/ass
+<img width="924" height="696" alt="Ekran Resmi 2026-02-23 ÖS 7 34 39" src="https://github.com/user-attachments/assets/62a645e6-24fa-4df7-b88a-c7b4b0331df0" />
+ets/29a8439c-1768-4b14-8784-caf541213d93" />
+
+DEAL:
+<img width="927" height="697" alt="Ekran Resmi 2026-02-23 ÖS 7 34 57" src="https://github.com/user-attachments/assets/bc81dbd1-8d65-43ef-8e0c-150c82e51fa6" />
+
+<img width="927" height="697" alt="Ekran Resmi 2026-02-23 ÖS 7 35 14" src="https://github.com/user-attachments/assets/98f918a8-6d96-4d96-9f16-b8de717f991c" />
+
+
+LOGIN:
+
+<img width="390" height="696" alt="Ekran Resmi 2026-02-23 ÖS 7 50 59" src="https://github.com/user-attachments/assets/8424a367-b26b-4e3c-b8f5-6ef9166f4362" />
+
+HOME PAGE:
+
 
