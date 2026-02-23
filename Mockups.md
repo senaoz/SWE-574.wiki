@@ -92,6 +92,17 @@ USER PROFILE:
 
 RATING PAGE:
 
+<img width="447" height="632" alt="Ekran Resmi 2026-02-23 ÖS 9 17 01" src="https://github.com/user-attachments/assets/99650046-fdb6-4d2e-a0cd-33fb1601f13e" />
+
+EXPLORE PAGE:
+
+<img width="453" height="691" alt="Ekran Resmi 2026-02-23 ÖS 9 15 53" src="https://github.com/user-attachments/assets/08e82e8f-22d3-4a13-8cfe-01ba29c16687" />
+
+<img width="452" height="693" alt="Ekran Resmi 2026-02-23 ÖS 9 16 13" src="https://github.com/user-attachments/assets/dc3507ec-8793-4f18-9c94-dba641ad9e3b" />
+
+<img width="450" height="698" alt="Ekran Resmi 2026-02-23 ÖS 9 16 28" src="https://github.com/user-attachments/assets/864065ed-c515-4b23-a1ce-4c104d59d2c8" />
+
+<img width="445" height="695" alt="Ekran Resmi 2026-02-23 ÖS 9 16 41" src="https://github.com/user-attachments/assets/fac9ef59-4fd2-4a0d-a086-cffab0e9ecc4" />
 
 
 HOME PAGE:
