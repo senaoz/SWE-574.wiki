@@ -90,6 +90,9 @@ USER PROFILE:
 
 <img width="448" height="697" alt="Ekran Resmi 2026-02-23 ÖS 8 08 09" src="https://github.com/user-attachments/assets/b9c99e0f-1266-4375-8170-152c3af38ec8" />
 
+RATING PAGE:
+
+
 
 HOME PAGE:
 
