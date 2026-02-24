@@ -102,7 +102,6 @@ At a high level, The Hive provides the following major functional capabilities:
 
 - Create, edit, extend, or archive offers and needs.
 - Assign semantic tags and optional approximate location.
-- Indicate availability using the integrated calendar for offers.
 - Specify capacity (number of participants) for each Offer or Need.
 
 **Handshake Mechanism**
@@ -175,7 +174,7 @@ At a high level, The Hive provides the following major functional capabilities:
 - The application must be Dockerized for deployment.
 - Database must be MySQL or PostgreSQL.
 - Backend language must be Python (Django REST) or Java (Spring Boot).
-- No external authentication (OAuth) or calendar synchronization.
+- No external authentication (OAuth)
 - No accessibility or dark-mode support required in the initial version.
 
 **Functional Constraints**
@@ -254,9 +253,8 @@ Each requirement is labeled FR–X for traceability and verification purposes.
 - FR–3.6 The system shall track the number of accepted participants for each Offer/Need and shall not allow accepting more participants than the declared capacity.
 - FR–3.7 Capacity may be increased while a post is active; it shall not be decreased below the current number of accepted participants.
 
-**FR–4: Calendar and Availability**
+**FR–4: Availability**
 
-- FR–4.1 The system shall allow users creating an Offer to define available time slots using an internal calendar.
 - FR–4.2 A requester viewing the offer shall be able to select one of the available hours for scheduling.
 
 **FR–5: Handshake Mechanism**
@@ -442,8 +440,7 @@ The relational schema shall include:
 | **Term**                    | **Definition**                                                                                                                                                                                    |
 | --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Admin**                   | A privileged user responsible for managing moderators, reviewing reports, handling user disputes, and maintaining tag integrity. Has full control over system settings.                           |
-| **Archive**                 | A historical record of completed or expired Offers and Needs. Completed items are visible on public profiles; expired items are hidden by default and visible to owners in a private view.       |
-| **Calendar (Availability)** | A scheduling component that allows users posting an Offer to specify available time slots for others to book.                                                                                     |
+| **Archive**                 | A historical record of completed or expired Offers and Needs. Completed items are visible on public profiles; expired items are hidden by default and visible to owners in a private view.       |                                                                                 |
 | **Comment**                 | Feedback or short message left by a participant after completing an exchange. Comments are public and automatically filtered for inappropriate content.                                           |
 | **Community Guidelines**    | A set of behavioral rules designed to promote respect, trust, and constructive interaction within *The Hive*. These guidelines replace any formal rating or reputation system.                    |
 | **Docker**                  | A containerization platform used for consistent deployment and environment replication.                                                                                                           |
