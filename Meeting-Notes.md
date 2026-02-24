@@ -1,3 +1,22 @@
+# Meeting 4: 24-Feb-2026
+**Participants:** Yusuf Savaş, Ayşenur Ünal, Sena Öz, Kenan Altunbaş  
+
+## Agenda
+Project Overview
+Workplan for open issues
+Review of initial mobile app on android studio
+
+## Decisions
+Profile and Event related issues will be prioritized
+apk will be created and mobile tests will be kicked-off
+Requirements will be revisited to make sure there are no gaps.
+
+## Action Items
+Web version fixes and enhancements for profile and events will be implemented by Sena until Mar-1.
+First mobile version will be shared as apk by Yusuf until 25-Feb.
+First mobile version will be tested by Ayşenur and issues will be raised until Mar-1.
+Requirements will be revisited, new issues will be create by Kenan until 28-Feb.
+
 # Meeting 3: 22-Feb-2026
 **Participants:** Yusuf Savaş, Ayşenur Ünal, Sena Öz, Kenan Altunbaş  
 
