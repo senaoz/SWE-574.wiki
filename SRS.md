@@ -175,7 +175,6 @@ At a high level, The Hive provides the following major functional capabilities:
 - Database must be MySQL or PostgreSQL.
 - Backend language must be Python (Django REST) or Java (Spring Boot).
 - No external authentication (OAuth)
-- No accessibility or dark-mode support required in the initial version.
 
 **Functional Constraints**
 
@@ -274,7 +273,7 @@ Each requirement is labeled FR–X for traceability and verification purposes.
 
 **FR–7: TimeBank System**
 
-- FR–7.1 Each user shall start with an initial balance of 5 hours.
+- FR–7.1 Each user shall start with an initial balance of 3 hours.
 - FR–7.2 The system shall update the TimeBank balance automatically when an exchange is completed:
   - The provider gains hours.
   - The requester loses hours.
@@ -387,7 +386,6 @@ The platform shall include:
 - Admin dashboard for system overview, reports, and tag management.
 - Moderator dashboard for reviewing reports and managing content.
 - All interfaces shall follow a clean, accessible layout with consistent navigation.
-- No accessibility-specific features (screen reader, dark mode) are required in the initial version.
 
 #### 3.3.2 Hardware interfaces
 
