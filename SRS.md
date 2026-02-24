@@ -178,7 +178,7 @@ At a high level, The Hive provides the following major functional capabilities:
 
 **Functional Constraints**
 
-- Offers are valid for 7 days by default; users may extend or renew but not shorten.
+- Offers and needs can be set in 1 year maximum.
 - Each user starts with 5 TimeBank hours.
 - When a user reaches a 10-hour surplus, they must create a Need to restore balance.
 - Location data must be approximate only; no exact addresses are stored.
@@ -238,10 +238,12 @@ Each requirement is labeled FR–X for traceability and verification purposes.
 
 - FR–3.1 The system shall allow users to create Offers and Needs containing:
     - Title
+    - Category
     - Description
     - Tags
     - Approximate location (if it is not remote, it is required)
-    - Duration (default 7 days)
+    - City (auto-dedected)
+    - Duration
     - Remote/in-person indicator
   - Capacity (default 1)
 
