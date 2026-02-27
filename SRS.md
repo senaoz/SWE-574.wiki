@@ -86,7 +86,7 @@ At a high level, The Hive provides the following major functional capabilities:
 
 **Offers and Needs Management**
 
-- Create, edit, extend, or archive offers and needs.
+- Creating, editing, cancelling and deleting offers and needs.
 - Assign semantic tags and optional approximate location.
 - Specify capacity (number of participants) for each Offer or Need.
 
@@ -113,7 +113,7 @@ At a high level, The Hive provides the following major functional capabilities:
 
 **Profile and Comment System**
 
-- Publicly display participation history, tags, and archived exchanges.
+- Publicly display participation history, tags, and old exchanges.
 - Allow comment posting after exchange completion, moderated by content filters.
 - Display user badges earned via objective milestones.
 
@@ -135,7 +135,7 @@ At a high level, The Hive provides the following major functional capabilities:
 
 **System Management**
 
-- Archive expired offers and completed exchanges.
+- Keep completed offers and completed exchanges.
 - Maintain transparency through publicly viewable activity histories.
 
 **Community Forum**
@@ -171,7 +171,7 @@ At a high level, The Hive provides the following major functional capabilities:
 - Communication is text-only; no video or audio integration.
 - Each exchange must involve a handshake for confirmation.
 - Offers and Needs may specify a capacity > 1 (default 1). The system shall prevent accepting more participants than the declared capacity.
-- Expired Offers/Needs shall not be displayed on public profile pages. Owners may access their own expired items in a private “Archived” view or via filters.
+
 
 **Community and Governance Constraints**
 
@@ -213,9 +213,9 @@ Each requirement is labeled FR–X for traceability and verification purposes.
 
 **FR–2: Profile Management**
 
-- FR–2.1 Each user shall have a public profile displaying their semantic tags, total hours given/received, badges, archived exchanges, and comments.
+- FR–2.1 Each user shall have a public profile displaying their interest tags, total hours given/received, badges, completed exchanges, and comments.
 - FR–2.2 The system shall display a user’s current TimeBank balance on their profile.
-- FR–2.3 The profile shall show an archive of completed exchanges. Expired Offers/Needs shall be hidden by default on public profiles; the owner may optionally view expired items via a private filter.
+- FR–2.3 The profile shall show completed exchanges.
 - FR–2.4 Users shall be able to edit personal details such as display name and description.
 - FR–2.5 The system shall automatically moderate user descriptions using keyword filters.
 
@@ -232,8 +232,8 @@ Each requirement is labeled FR–X for traceability and verification purposes.
     - Remote/in-person indicator
   - Capacity (default 1)
 
-- FR–3.2 Users shall be able to renew or extend offers but not shorten their expiration date.
-- FR–3.3 Offers and needs shall automatically archive after expiration.
+- FR–3.2 Users shall be able to edit offers.
+- FR–3.3 Offers and needs shall be shown on the profile after completion.
 - FR–3.4 Users shall be able to mark their offers as remote.
 - FR–3.5 Users shall assign one or more semantic tags when posting.
 - FR–3.6 The system shall track the number of accepted participants for each Offer/Need and shall not allow accepting more participants than the declared capacity.
@@ -299,11 +299,10 @@ Each requirement is labeled FR–X for traceability and verification purposes.
 - FR–11.3 Admins shall have the ability to manage moderators and system-wide settings.
 - FR–11.4 Reports and their resolutions shall be logged in the system for transparency.
 
-**FR–12: Archiving and Transparency**
+**FR–12: Completion and Transparency**
 
-- FR–12.1 The system shall automatically archive expired or completed Offers and Needs.
-- FR–12.2 Completed archived content shall be visible under each user’s public profile. Expired items shall be hidden by default on public profiles; owners may access expired items in a private archived view.
-- FR–12.3 Users shall be able to view their past exchanges, including dates and durations.
+- FR–12.1 Completed content shall be visible under each user’s public profile.
+- FR–12.2 Users shall be able to view their past exchanges, including dates and durations.
 
 **FR–13: Badges**
 
@@ -325,7 +324,6 @@ Each requirement is labeled FR–X for traceability and verification purposes.
 - FR–14.1 The system shall provide a dedicated “Active Items” page for authenticated users to manage ongoing participation.
 - FR–14.2 All services that are inactive or active shall present on the profile.
 - FR–14.3 Each item on this page shall show status (Pending, Confirmed/Active, Full), capacity/accepted counts, and quick actions (view, message, cancel/withdraw where applicable).
-- FR–14.4 The Active Items page shall not display expired or completed items; those are available in Archived views.
 
 **FR–15: Community Forum**
 
@@ -363,7 +361,7 @@ Each requirement is labeled FR–X for traceability and verification purposes.
 
 #### 3.2.4 Availability
 - NFR–12 In case of temporary downtime, users shall be notified through a maintenance page.
-- NFR–13 Archived data shall remain accessible even during limited system maintenance.
+- NFR–13 Completed exchanges shall remain accessible even during limited system maintenance.
 
 ### 3.3 External Interfaces
 
@@ -431,8 +429,7 @@ The relational schema shall include:
 
 | **Term**                    | **Definition**                                                                                                                                                                                    |
 | --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Admin**                   | A privileged user responsible for managing moderators, reviewing reports, handling user disputes, and maintaining tag integrity. Has full control over system settings.                           |
-| **Archive**                 | A historical record of completed or expired Offers and Needs. Completed items are visible on public profiles; expired items are hidden by default and visible to owners in a private view.       |                                                                                 |
+| **Admin**                   | A privileged user responsible for managing moderators, reviewing reports, handling user disputes, and maintaining tag integrity. Has full control over system settings.                           |                                                                              |
 | **Comment**                 | Feedback or short message left by a participant after completing an exchange. Comments are public and automatically filtered for inappropriate content.                                           |
 | **Community Guidelines**    | A set of behavioral rules designed to promote respect, trust, and constructive interaction within *The Hive*. These guidelines replace any formal rating or reputation system.                    |
 | **Docker**                  | A containerization platform used for consistent deployment and environment replication.                                                                                                           |
@@ -440,7 +437,7 @@ The relational schema shall include:
 | **Moderator**               | A user role responsible for maintaining community quality by managing reports, filtering content, and enforcing guidelines.                                                                       |
 | **Need**                    | A service request posted by a user (e.g., “Help assembling furniture” or “Assistance with a computer setup”).                                                                                     |
 | **Offer**                   | A service proposal posted by a user (e.g., “Tutoring in math” or “Cooking a traditional meal”). Offers can include optional availability hours and can be remote or location-based.               |
-| **Profile**                 | A public user page displaying summary information, active and archived Offers/Needs, comments, and TimeBank balance.                                                                              |
+| **Profile**                 | A public user page displaying summary information, active and completed Offers/Needs, comments, and TimeBank balance.                                                                              |
 | **Remote Service**          | An Offer or Need that does not require physical proximity, such as online tutoring or digital collaboration.                                                                                      |
 | **Report**                  | A user-submitted flag indicating inappropriate or unsafe behavior or content.                                                                                                                     |
 | **Semantic Tag**            | A descriptive keyword or concept associated with an Offer or Need, such as *cooking*, *tutoring*, or *companionship*. Tags can be created by users and are inspired by WikiData’s semantic model. |
