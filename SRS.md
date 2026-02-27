@@ -41,21 +41,7 @@ The primary goals of The Hive are:
 
 ### 1.3 Definitions, Acronyms and Abbreviations
 
-| Term             | Definition                                                                                                     |
-| ---------------- | -------------------------------------------------------------------------------------------------------------- |
-| **Offer**        | A post created by a user describing a service they are willing to provide (e.g., tutoring, cooking, repairs).  |
-| **Need**         | A post describing a service a user is requesting from the community.                                           |
-| **Handshake**    | The process by which a requester explicitly accepts an offer to finalize an exchange.                          |
-| **TimeBank**     | A virtual currency system where 1 hour of service equals 1 TimeBank hour.                                      |
-| **Semantic Tag** | A keyword or concept used to categorize and describe offers/needs (e.g., *cooking*, *tutoring*).               |
-| **Archive**      | A record of completed or expired offers and needs. Completed exchanges are visible on public profiles; expired items are hidden by default and are only visible to the owner and admins/moderators. |
-| **Moderator**    | A user with privileges to review reports, manage comments, and handle inappropriate content.                   |
-| **Admin**        | A user with full system privileges, including moderator management and tag curation.                           |
-| **Docker**       | Containerization technology used for packaging and deploying the application consistently across environments. |
-| **RESTful API**  | An application programming interface following the principles of Representational State Transfer (REST).       |
-| **Badge**        | A non-rating recognition awarded automatically based on objective participation/activity milestones (e.g., hours contributed, exchanges completed). |
-| **Capacity**     | The maximum number of participants that can be accepted for a single Offer or Need.                             |
-
+Refer to **Section 4.1 (Glossary)** for the definition of all terms, acronyms, and abbreviations used throughout this document.
 
 ### 1.4 References
 - IEEE 830-1998 – IEEE Recommended Practice for Software Requirements Specifications.
@@ -466,4 +452,8 @@ The relational schema shall include:
 | **Community Forum**         | A space in the application with two tabs: Discussions for ongoing community topics and Events for announcements with date/time and optional location.                                              |
 | **Discussion**              | A forum topic consisting of a title and body where users can comment and converse asynchronously.                                                                                                 |
 | **Event**                   | A forum topic announcing a scheduled happening with date/time and optional location, optionally linked to an Offer or Need.                                                                        |
-
+| **Handshake** | The formal mutual agreement between a Provider and a Requester. It transitions an exchange from "Pending" to "Active" and enables private messaging. |
+| **Approximate Location** | A privacy-preserving mechanism that displays a post’s location with a randomized offset (fuzzing). It ensures that exact street addresses are never stored or exposed. |
+| **Semantic Tag** | A concept-based label retrieved and validated via the Wikidata API to ensure services are categorized by meaning and hierarchy rather than just keywords. |
+| **TimeBank Capacity** | The maximum number of participants allowed for a single Offer or Need. Once accepted handshakes reach this number, the post is automatically marked as "Full." |
+| **Rating** | A numerical score (1–5 stars) provided by a user alongside a comment after a completed exchange to evaluate the quality of the service provided.
