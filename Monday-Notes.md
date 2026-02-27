@@ -1,5 +1,3 @@
-# Monday Notes (aka in lessons notes)
-
 ## Week 1 — 9 February
 
 ## Week 2 — 16 February
@@ -21,7 +19,7 @@
 
 ---
 
-## Bir servis için “öne çıkarma” (ranking) algoritması nasıl olmalı?
+### Bir servis için “öne çıkarma” (ranking) algoritması nasıl olmalı?
 
 ### Kullanılacak sinyaller (senin listene göre)
 - **En son ne zaman servis verdi** (aktiflik / freshness)
@@ -40,7 +38,7 @@
 
 ---
 
-## Search engine için rating nasıl olmalı? (tasarım notları)
+### Search engine için rating nasıl olmalı? (tasarım notları)
 - İçerik/ilan kalitesi (açıklama doluluğu, tag uygunluğu)
 - Kullanıcı reputasyonu (tamamlanma/iptal oranı, rapor/şikayet sinyalleri)
 - Kişiselleştirme (ilgi alanları + geçmiş tag’lere göre reco)
@@ -48,7 +46,7 @@
 
 ---
 
-## Admin Panel
+### Admin Panel
 
 ### Graph of community (Social Network Analysis)
 - “Kim kimden ne kadar aldı/verdi” grafiği (directed weighted graph)
@@ -80,7 +78,7 @@
 
 ---
 
-## Presentation (iletişim & demo stratejisi)
+### Presentation (iletişim & demo stratejisi)
 
 ### Ne sunarsam iyi communicate kurarım?
 - 2–3 fikir oluştur → mock ile sun → müşteri ilgilenmezse bile feedback toplarsın
@@ -97,7 +95,7 @@
 
 ---
 
-## Engineering process notları
+### Engineering process notları
 - Pull requestlerde ciddi olun
 - Main branch’i protect edin
 - Her şey PR’dan geçsin
