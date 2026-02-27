@@ -179,7 +179,7 @@ At a high level, The Hive provides the following major functional capabilities:
 **Functional Constraints**
 
 - Offers and needs can be set in 1 year maximum.
-- Each user starts with 5 TimeBank hours.
+- Each user starts with 3 TimeBank hours.
 - When a user reaches a 10-hour surplus, they must create a Need to restore balance.
 - Location data must be approximate only; no exact addresses are stored.
 - Communication is text-only; no video or audio integration.
@@ -189,7 +189,6 @@ At a high level, The Hive provides the following major functional capabilities:
 
 **Community and Governance Constraints**
 
-- No voting or rating system is implemented.
 - Comments are moderated by an automated filter.
 - Community guidelines define acceptable behavior.
 - Reports of inappropriate content must be reviewable by moderators.
@@ -283,19 +282,19 @@ Each requirement is labeled FR–X for traceability and verification purposes.
 - FR–7.5 All TimeBank transactions shall be logged for auditability.
 - FR–7.6 For exchanges with multiple participants, the system shall record a separate transaction per participant reflecting the actual hours contributed and received.
  - FR–7.7 Anti-hoarding rule (multi-participant): A provider facilitating a session with multiple requesters shall earn at most the actual session duration once (e.g., a 1-hour session with 3 requesters credits the provider 1 hour total, not 3). Each requester is debited individually (3 requesters each pay 1 hour → total debited 3 hours).
+ - FR-7.8 The system shall only allow whole-hour transactions; fractional TimeBank hours (e.g., 0.5 or 1.5 hours) shall not be supported.
 
 **FR–8: Tagging and Search**
 
-- FR–8.1 The system shall use semantic tags to describe Offers and Needs.
-- FR–8.2 Users shall be able to search and filter content by tags.
-- FR–8.3 Users shall be able to create new tags freely.
-- FR–8.4 Tags shall follow a simple hierarchy inspired by WikiData’s tagging model.
- - FR–8.5 Default ordering for lists and map results shall be by distance from the user’s set location.
+ - FR–8.1 The system shall integrate with the Wikidata API to suggest and validate semantic tags during the creation of an Offer or Need.
+ - FR–8.2 Users shall be able to search and filter content by tags.
+ - FR–8.3 Search Filtering: The search filters shall only display and allow selection from tags that are currently active in the database (i.e., tags associated with at least one existing post), preventing empty search results.
+
 
 **FR–9: Map-Based Visualization**
 
 - FR–9.1 The system shall display Offers and Needs on an interactive map.
-- FR–9.2 Locations shall always be approximate, never exact addresses.
+- FR–9.2: The system shall visualize locations using a randomized offset (fuzzing) within a specific radius (e.g., 500m) to ensure the exact address is never exposed on the map or in the post details.
 - FR–9.3 The map shall visually differentiate between Offers and Needs.
 - FR–9.4 The map shall allow filtering by distance, tag, and service type.
 
@@ -304,6 +303,8 @@ Each requirement is labeled FR–X for traceability and verification purposes.
 - FR–10.1 After completing an exchange, both participants may leave a comment on each other’s profile.
 - FR–10.2 All comments shall pass through automated text moderation filters.
 - FR–10.3 Comments shall be publicly visible on profiles.
+- FR–10.4 The system shall allow users to provide a numerical rating (1 to 5 stars) alongside their written comment after a confirmed exchange is completed.
+- FR–10.5 The average rating score shall be displayed on the user's public profile and on their Offer/Need cards.
 
 **FR–11: Reporting and Moderation**
 
@@ -317,6 +318,21 @@ Each requirement is labeled FR–X for traceability and verification purposes.
 - FR–12.1 The system shall automatically archive expired or completed Offers and Needs.
 - FR–12.2 Completed archived content shall be visible under each user’s public profile. Expired items shall be hidden by default on public profiles; owners may access expired items in a private archived view.
 - FR–12.3 Users shall be able to view their past exchanges, including dates and durations.
+
+**FR–13: Badges**
+
+- FR–13.1 The system shall award badges automatically based on objective criteria derived from system data; no manual endorsements or ratings are required.
+- FR–13.2 The system shall display earned badges on the user’s profile and next to the user’s display name on Offer/Need cards.
+- FR–13.3 Badge eligibility shall be recalculated on a scheduled basis (e.g., daily). Some badges may be dynamic and expire if criteria are no longer met; milestone badges remain once earned.
+- FR–13.4 The initial badge set shall include (at minimum):
+  - Helper I/II/III: total hours contributed ≥ 5 / 25 / 100.
+  - Exchange Starter I/II: completed exchanges ≥ 5 / 20.
+  - Tag Specialist: ≥ 3 completed exchanges under the same primary tag.
+  - All‑Rounder: completed exchanges in ≥ 5 distinct tags.
+  - Consistent Contributor: ≥ 5 completed exchanges within the last 60 days (dynamic).
+  - Veteran Bee: account age ≥ 1 year and completed exchanges ≥ 20.
+- FR–13.5 The system shall provide an admin-visible catalog of badge definitions with codes, names, descriptions, and criteria references.
+- FR–13.6 Badges shall be informational and non-rating; they shall not affect search ranking or access rights.
 
 **FR–14: Active Items Management**
 
@@ -334,21 +350,11 @@ Each requirement is labeled FR–X for traceability and verification purposes.
 - FR–15.5 Event posts may optionally link to an Offer or Need; such links shall be displayed on both the event and the linked item pages.
 - FR–15.6 Forum lists default ordering shall be by recency; users may filter by tag.
 
-**FR–13: Badges**
+** FR–16: User Interaction Features**
 
-- FR–13.1 The system shall award badges automatically based on objective criteria derived from system data; no manual endorsements or ratings are required.
-- FR–13.2 The system shall display earned badges on the user’s profile and next to the user’s display name on Offer/Need cards.
-- FR–13.3 Badge eligibility shall be recalculated on a scheduled basis (e.g., daily). Some badges may be dynamic and expire if criteria are no longer met; milestone badges remain once earned.
-- FR–13.4 The initial badge set shall include (at minimum):
-  - Helper I/II/III: total hours contributed ≥ 5 / 25 / 100.
-  - Exchange Starter I/II: completed exchanges ≥ 5 / 20.
-  - Tag Specialist: ≥ 3 completed exchanges under the same primary tag.
-  - All‑Rounder: completed exchanges in ≥ 5 distinct tags.
-  - Consistent Contributor: ≥ 5 completed exchanges within the last 60 days (dynamic).
-  - Veteran Bee: account age ≥ 1 year and completed exchanges ≥ 20.
-- FR–13.5 The system shall provide an admin-visible catalog of badge definitions with codes, names, descriptions, and criteria references.
-- FR–13.6 Badges shall be informational and non-rating; they shall not affect search ranking or access rights.
-
+ - FR–16.1: The system shall allow authenticated users to Save Offers or Needs for future reference.
+ - FR–16.2: A dedicated "Saved Items" section shall be provided in the user's dashboard to manage these posts.
+ - FR–16.3: The system shall provide a Share button for each post, generating a unique URL or social media integration link to allow external distribution of the Offer/Need.
 
 ### 3.2 Non-Functional Requirements
 
