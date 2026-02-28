@@ -333,8 +333,7 @@ Each requirement is labeled FR–X for traceability and verification purposes.
 - FR–15.2 Discussions tab shall allow users to create discussion topics with title and body, post comments, and search by keywords and tags.
 - FR–15.3 Events tab shall allow users to create event posts with title, description, date/time, optional location (approximate or remote), and tags.
 - FR–15.4 Forum posts and comments shall be moderated by the same reporting and moderation tools defined in FR–11.
-- FR–15.5 Event posts may optionally link to an Offer or Need; such links shall be displayed on both the event and the linked item pages.
-- FR–15.6 Forum lists default ordering shall be by recency; users may filter by tag.
+- FR–15.5 Forum lists default ordering shall be by recency; users may filter by tag.
 
 ** FR–16: User Interaction Features**
 
