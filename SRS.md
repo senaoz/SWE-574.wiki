@@ -221,6 +221,8 @@ Each requirement is labeled FR–X for traceability and verification purposes.
 - FR–2.5 The system shall automatically moderate user descriptions using keyword filters.
 - FR-2.6: The system shall display the user's selected interests on their public profile using a "tag" format.
 - FR-2.7: Users shall be able to add or remove interests from their profile at any time through the profile edit interface.
+- FR-2.8 (Mobile Specific): The system shall allow users to upload or update their profile picture using the device’s camera or gallery, including image cropping functionality before upload.
+- FR-2.9 (Mobile Specific): Profile editing interfaces shall be implemented using bottom sheets to enhance mobile user experience.
 
 **FR–3: Offer and Need Management**
 
@@ -240,6 +242,7 @@ Each requirement is labeled FR–X for traceability and verification purposes.
 - FR–3.5 Users shall assign one or more semantic tags when posting.
 - FR–3.6 The system shall track the number of accepted participants for each Offer/Need and shall not allow accepting more participants than the declared capacity.
 - FR–3.7 Capacity may be increased while a post is active; it shall not be decreased below the current number of accepted participants.
+- FR-3.8 (Mobile Specific): Users shall be able to attach up to 3 photos taken via the device camera to any Offer or Need post; images must be compressed before upload to minimize bandwidth.
 
 **FR–4: Availability**
 
@@ -253,12 +256,14 @@ Each requirement is labeled FR–X for traceability and verification purposes.
 - FR–5.4 The system shall record the date and duration of the confirmed exchange in both users’ histories.
 - FR–5.5 A Need or Offer may accept multiple participants up to its capacity. Each acceptance shall increment the accepted participant count.
 - FR–5.6 When accepted participants reach capacity, the post shall be marked Full and no additional requests may be accepted.
+- FR-5.7 (Mobile Specific): The system shall send real-time push notifications via Firebase Cloud Messaging (FCM) when a user receives a new Handshake request or a status update on their application.
 
 **FR–6: Messaging System**
 
 - FR–6.1 The system shall allow text-based communication between participants in an active exchange.
 - FR–6.2 Messages shall be private and visible only to participants.
 - FR–6.3 Messaging shall be disabled after an exchange is marked complete.
+- FR-6.4 (Mobile Specific): The mobile application shall support real-time push notifications for all incoming private messages.
 
 **FR–7: TimeBank System**
 
@@ -285,6 +290,7 @@ Each requirement is labeled FR–X for traceability and verification purposes.
 - FR–9.2: The system shall visualize locations using a randomized offset (fuzzing) within a specific radius (e.g., 500m) to ensure the exact address is never exposed on the map or in the post details.
 - FR–9.3 The map shall visually differentiate between Offers and Needs.
 - FR–9.4 The map shall allow filtering by distance, tag, and service type.
+- FR-9.5 (Mobile Specific): The app shall include a "Center on Me" feature using device GPS to locate the user and display nearby services within the current physical proximity.
 
 **FR–10: Comment and Feedback System**
 
@@ -341,12 +347,20 @@ Each requirement is labeled FR–X for traceability and verification purposes.
  - FR–16.2: A dedicated "Saved Items" section shall be provided in the user's dashboard to manage these posts.
  - FR–16.3: The system shall provide a Share button for each post, generating a unique URL or social media integration link to allow external distribution of the Offer/Need.
 
+**FR–17: Mobile-Specific Features**
+
+- FR-17.1 The application shall implement local caching (using a Room database) for user profiles and the last 24 hours of service listings to enable offline viewing.
+- FR-17.2 The system shall queue critical actions (e.g., applying for a service) performed while offline and synchronize them automatically when internet connectivity is restored.
+- FR-17.3 The mobile app shall support Deep Linking to allow users to navigate directly to specific service posts or user profiles from external links or notifications.
+- FR-17.4 The app shall support the Android Share Sheet to generate and distribute unique URLs for Offers and Needs.
+
 ### 3.2 Non-Functional Requirements
 
 #### 3.2.1 Performance
 - NFR–1 The system shall support at least 500 concurrent users with no more than 3-second response time for page loads.
 - NFR–2 Map data and service listings shall load asynchronously for responsiveness.
-- NFR–3 Backend API shall handle at least 50 requests per second under normal conditions..
+- NFR–3 Backend API shall handle at least 50 requests per second under normal conditions.
+- NFR-14 (Mobile Specific): The app launch time (cold start) shall be less than 2 seconds, and UI transitions shall maintain a consistent 60 FPS.
 
 #### 3.2.2 Security
 - NFR–4 All user authentication shall use encrypted HTTPS connections.
@@ -354,6 +368,7 @@ Each requirement is labeled FR–X for traceability and verification purposes.
 - NFR–6 User messages and profiles shall be accessible only to authenticated users.
 - NFR–7 Location data shall be generalized to prevent revealing exact addresses.
 - NFR–8 Admin and moderator actions shall be logged for audit tracking.
+- NFR-15 (Mobile Specific): Authentication tokens shall be stored securely using EncryptedSharedPreferences or the Android Keystore system.
 
 #### 3.2.3 Reliability
 - NFR–9 The system shall be available 95% of the time in normal operation.
