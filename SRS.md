@@ -210,6 +210,7 @@ Each requirement is labeled FR–X for traceability and verification purposes.
 - FR–1.3 The system shall provide login and logout functionality.
 - FR–1.4 The system shall encrypt all stored passwords using secure hashing.
 - FR–1.5 The system shall provide session-based authentication for authorized access.
+- FR-1.6 The system shall prompt users to select at least one interest (semantic tag) during the registration process to personalize their profile experience.
 
 **FR–2: Profile Management**
 
@@ -218,12 +219,13 @@ Each requirement is labeled FR–X for traceability and verification purposes.
 - FR–2.3 The profile shall show completed exchanges.
 - FR–2.4 Users shall be able to edit personal details such as display name and description.
 - FR–2.5 The system shall automatically moderate user descriptions using keyword filters.
+- FR-2.6: The system shall display the user's selected interests on their public profile using a "tag" format.
+- FR-2.7: Users shall be able to add or remove interests from their profile at any time through the profile edit interface.
 
 **FR–3: Offer and Need Management**
 
 - FR–3.1 The system shall allow users to create Offers and Needs containing:
     - Title
-    - Category
     - Description
     - Tags
     - Approximate location (if it is not remote, it is required)
