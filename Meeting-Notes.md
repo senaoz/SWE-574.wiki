@@ -1,3 +1,32 @@
+# Meeting 4: 1-Mar-2026
+**Participants:** Yusuf Savaş, Ayşenur Ünal, Sena Öz, Kenan Altunbaş  
+
+## Agenda
+Project Overview
+Next steps for open issues
+SRS suggestions for mobile
+First Presentation Plan
+
+## Decisions
+Requirement add/remove decisions are made(details under action items).
+MangoDB usability will be clarified with the customer.
+Agreed issues will be opened.
+
+## Action Items
+Items below will be made by Kenan until end of Mar-1.
+- FR8.3 will be removed.
+- New req. for filtering on existing tags will be added.
+- Raise issue for showing rating and 1 badge near to name.
+- Issue will be raised for fuzzy location logic and landing page direction issue.
+- Issues will be raised for 3.8, 5.7, 9.5 and NFR-15.
+Items below will be made by Ayşenur until end of Mar-3.
+- Issue will be raised for link to service problem on the profile.
+- Handshake process will be investigated in detail and new design will be made.
+
+- Open issues for mobile will be closed by Yusuf until Mar-3.
+- Open issues for web that has milestone as Presentation #1 will be closed by Sena until Mar-3.
+
+
 # Meeting 4: 24-Feb-2026
 **Participants:** Yusuf Savaş, Ayşenur Ünal, Sena Öz, Kenan Altunbaş  
 
