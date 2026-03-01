@@ -280,7 +280,7 @@ Each requirement is labeled FR–X for traceability and verification purposes.
 **FR–8: Tagging and Search**
 
  - FR–8.1 The system shall integrate with the Wikidata API to suggest and validate semantic tags during the creation of an Offer or Need.
- - FR–8.2 Users shall be able to search and filter content by tags.
+ - FR–8.2 Users shall be able to search and filter content by already existing tags.
  - FR–8.3 Search Filtering: The search filters shall only display and allow selection from tags that are currently active in the database (i.e., tags associated with at least one existing post), preventing empty search results.
 
 
@@ -290,7 +290,7 @@ Each requirement is labeled FR–X for traceability and verification purposes.
 - FR–9.2: The system shall visualize locations using a randomized offset (fuzzing) within a specific radius (e.g., 500m) to ensure the exact address is never exposed on the map or in the post details.
 - FR–9.3 The map shall visually differentiate between Offers and Needs.
 - FR–9.4 The map shall allow filtering by distance, tag, and service type.
-- FR-9.5 (Mobile Specific): The app shall include a "Center on Me" feature using device GPS to locate the user and display nearby services within the current physical proximity.
+- FR-9.5 (Mobile Specific): The app shall include a "Near to Me" feature using device GPS to locate the user and display nearby services within the current physical proximity.
 
 **FR–10: Comment and Feedback System**
 
@@ -298,7 +298,7 @@ Each requirement is labeled FR–X for traceability and verification purposes.
 - FR–10.2 All comments shall pass through automated text moderation filters.
 - FR–10.3 Comments shall be publicly visible on profiles.
 - FR–10.4 The system shall allow users to provide a numerical rating (1 to 5 stars) alongside their written comment after a confirmed exchange is completed.
-- FR–10.5 The average rating score shall be displayed on the user's public profile and on their Offer/Need cards.
+- FR–10.5 The average rating score shall be displayed on the user's public profile and near to the username.
 
 **FR–11: Reporting and Moderation**
 
