@@ -282,6 +282,8 @@ Each requirement is labeled FR–X for traceability and verification purposes.
  - FR–8.1 The system shall integrate with the Wikidata API to suggest and validate semantic tags during the creation of an Offer or Need.
  - FR–8.2 Users shall be able to search and filter content by already existing tags.
  - FR–8.3 Search Filtering: The search filters shall only display and allow selection from tags that are currently active in the database (i.e., tags associated with at least one existing post), preventing empty search results.
+ - FR-8.4 (Mobile Specific): Filtering interfaces shall be implemented using bottom sheets to enhance mobile user experience.
+
 
 
 **FR–9: Map-Based Visualization**
@@ -349,10 +351,9 @@ Each requirement is labeled FR–X for traceability and verification purposes.
 
 **FR–17: Mobile-Specific Features**
 
-- FR-17.1 The application shall implement local caching (using a Room database) for user profiles and the last 24 hours of service listings to enable offline viewing.
-- FR-17.2 The system shall queue critical actions (e.g., applying for a service) performed while offline and synchronize them automatically when internet connectivity is restored.
-- FR-17.3 The mobile app shall support Deep Linking to allow users to navigate directly to specific service posts or user profiles from external links or notifications.
-- FR-17.4 The app shall support the Android Share Sheet to generate and distribute unique URLs for Offers and Needs.
+- FR-17.1 The system shall queue critical actions (e.g., applying for a service) performed while offline and synchronize them automatically when internet connectivity is restored.
+- FR-17.2 The mobile app shall support Deep Linking to allow users to navigate directly to specific service posts or user profiles from external links or notifications.
+- FR-17.3 The app shall support the Android Share Sheet to generate and distribute unique URLs for Offers and Needs.
 
 ### 3.2 Non-Functional Requirements
 
