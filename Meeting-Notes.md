@@ -2,10 +2,10 @@
 **Participants:** Yusuf Savaş, Ayşenur Ünal, Sena Öz, Kenan Altunbaş  
 
 ## Agenda
-Project Overview
-Next steps for open issues
-SRS suggestions for mobile
-First Presentation Plan
+- Project Overview
+- Next steps for open issues
+- SRS suggestions for mobile
+- First Presentation Plan
 
 ## Decisions
 Requirement add/remove decisions are made(details under action items).
@@ -25,6 +25,9 @@ Items below will be made by Ayşenur until end of Mar-3.
 
 - Open issues for mobile will be closed by Yusuf until Mar-3.
 - Open issues for web that has milestone as Presentation #1 will be closed by Sena until Mar-3.
+
+
+
 
 
 # Meeting 4: 24-Feb-2026
