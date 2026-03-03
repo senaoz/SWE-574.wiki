@@ -101,3 +101,27 @@
 - Her şey PR’dan geçsin
 - PR convention’larınız belli olsun
 - Recommendation algoritması: fikri çıkar → planla (implementation sonra)
+
+## Week 3 — 2 March
+
+### Genel konuşma (presentation delivery)
+- “Few features” istemiyorum: az ama **anlamlı ve uçtan uca** değer gösteren bir akış.
+- Senaryonun **consistent** olması (uçtan uca aynı hikâye, kopmayan flow).
+- **Username’ler realistic** olmalı (demo data gerçekçi).
+- Sunan kişi **situasyona hakim** olmalı (akışı ezbere değil, gerçekten biliyor gibi).
+- Audience ile **engaged**
+
+### Gruba konuşma (demo setup & flow)
+- “Hareket halinde” (mobile) yaptığım aktiviteler ile “big ekran” (desktop/presentation) aktiviteleri farklı → **rolleri ayır**.
+- Sistem hedefi: **offer management** → bunu “smooth” göstereceğiz.
+- **Login yasak**
+
+### Development progress & PR disiplini
+- “Development progress nasıl gidiyor?” sorusuna net cevap verecek görünürlük:  
+  - issue → branch → PR → review 
+- PR için kriterler olmalı:
+  - Review (en az 1 reviewer)
+  - PR yapan kişi “occupied” etmemeli (tek PR ile herkesi kilitleme / küçük PR)
+  - Unit test beklentisi (en azından kritik akışlar)
+- “PR becerilerim olması gerekiyor” → PR açıklaması, scope yönetimi, küçük commit’ler.
+- **UNIT TESTs** is must!
