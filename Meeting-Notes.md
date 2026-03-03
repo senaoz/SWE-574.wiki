@@ -2,6 +2,28 @@
 **Participants:** Yusuf Savaş, Ayşenur Ünal, Sena Öz, Kenan Altunbaş  
 
 ## Agenda
+- Monday Minutes Review
+- Unit Test Addition for PR
+- Scenerio
+- apk release on GitHub
+
+## Decisions
+
+- Code reviews will be made from Mar-3 on.
+- Scenerio will be clarified.
+- apk will be added to Github.
+- Next meeting will be on Mar-8 noon. 
+
+## Action Items
+- Unit tests will be added by Sena until Mar-3.
+- Scenerio will be clarified by Kenan until Mar-4.
+- apk release will be added to Github by Yusuf until Mar-5.
+- Issue will be raised for Android version by Kenan until Mar-3.
+
+# Meeting 5: 1-Mar-2026
+**Participants:** Yusuf Savaş, Ayşenur Ünal, Sena Öz, Kenan Altunbaş  
+
+## Agenda
 - Project Overview
 - Next steps for open issues
 - SRS suggestions for mobile
