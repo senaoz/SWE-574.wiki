@@ -1,4 +1,4 @@
-# Meeting 5: 1-Mar-2026
+# Meeting 6: 3-Mar-2026
 **Participants:** Yusuf Savaş, Ayşenur Ünal, Sena Öz, Kenan Altunbaş  
 
 ## Agenda
