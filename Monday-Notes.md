@@ -102,6 +102,8 @@
 - PR convention’larınız belli olsun
 - Recommendation algoritması: fikri çıkar → planla (implementation sonra)
 
+![IMG_5854](https://github.com/user-attachments/assets/085400ac-0244-4593-87f2-73f831f5b9a2)
+
 ## Week 3 — 2 March
 
 ### Genel konuşma (presentation delivery)
