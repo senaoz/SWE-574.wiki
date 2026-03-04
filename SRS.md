@@ -318,14 +318,20 @@ Each requirement is labeled FR–X for traceability and verification purposes.
 
 - FR–13.1 The system shall award badges automatically based on objective criteria derived from system data; no manual endorsements or ratings are required.
 - FR–13.2 The system shall display earned badges on the user’s profile and next to the user’s display name on Offer/Need cards.
-- FR–13.3 Badge eligibility shall be recalculated on a scheduled basis (e.g., daily). Some badges may be dynamic and expire if criteria are no longer met; milestone badges remain once earned.
+- FR–13.3 Badge eligibility shall be recalculated dynamically. Some badges may be dynamic and expire if criteria are no longer met; milestone badges remain once earned.
 - FR–13.4 The initial badge set shall include (at minimum):
-  - Helper I/II/III: total hours contributed ≥ 5 / 25 / 100.
-  - Exchange Starter I/II: completed exchanges ≥ 5 / 20.
-  - Tag Specialist: ≥ 3 completed exchanges under the same primary tag.
-  - All‑Rounder: completed exchanges in ≥ 5 distinct tags.
-  - Consistent Contributor: ≥ 5 completed exchanges within the last 60 days (dynamic).
-  - Veteran Bee: account age ≥ 1 year and completed exchanges ≥ 20.
+  - Newcomer: Awarded upon successful account creation.
+  - Polished Wings: Awarded when the user sets a profile picture.
+  - Pollen Collector: Awarded when the user adds at least one interest tag.
+  - Nectar Expert: Awarded when the user adds 5 or more interest tags.
+  - Sweet Taste: Awarded when the user receives their first rating.
+  - Honeycomb Star: Awarded when the user receives 5 ratings.
+  - Queen's Choice: Awarded when the user receives 10 or more ratings.
+  - Honey Maker: Awarded upon the completion of the user's first service exchange.
+  - Worker Bee: Awarded after completing 5 successful exchanges.
+  - Pollinator Bee: Awarded after completing 10 successful exchanges.
+  - Elite Forager: Awarded after completing 25 successful exchanges.
+  - Queen Bee: Awarded when the user contributes 50 or more hours.
 - FR–13.5 The system shall provide an admin-visible catalog of badge definitions with codes, names, descriptions, and criteria references.
 - FR–13.6 Badges shall be informational and non-rating; they shall not affect search ranking or access rights.
 
