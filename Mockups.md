@@ -1,4 +1,3 @@
-## Mobile App Mockups
 
 Below are the mockup pages designed with Figma.
 
