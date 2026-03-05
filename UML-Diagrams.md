@@ -16,121 +16,136 @@
 ---
 
 ## 1. Use Case Diagram
+### 1.1 Guest Use Cases
 
 ```mermaid
-graph TB
-    subgraph "The Hive Platform"
+graph LR
+    Guest(["🧑 Guest"])
 
-        subgraph "Authentication"
-            UC1["Register"]
-            UC2["Login"]
-        end
+    subgraph "The Hive Platform"
+        UC1(["Register"])
+        UC2(["Login"])
+        UC5(["Browse & Search Services"])
+        UC6(["View Service Details"])
+    end
+
+    Guest --- UC1
+    Guest --- UC2
+    Guest --- UC5
+    Guest --- UC6
+```
+
+### 1.2 Registered User Use Cases
+
+```mermaid
+graph LR
+    User(["🧑 Registered User"])
+
+    subgraph "The Hive Platform"
+        direction TB
 
         subgraph "Service Management"
-            UC4["Create Service<br/>(Offer/Need)"]
-            UC5["Browse & Search<br/>Services"]
-            UC6["View Service Details"]
-            UC7["Save / Unsave Service"]
-            UC8["Edit / Delete Service"]
-            UC9["Send Join Request"]
-            UC10["Approve / Reject<br/>Join Request"]
-            UC11["Complete Service"]
-            UC12["Cancel Service"]
+            UC4(["Create Service (Offer/Need)"])
+            UC5(["Browse & Search Services"])
+            UC7(["Save / Unsave Service"])
+            UC8(["Edit / Delete Service"])
+            UC9(["Send Join Request"])
+            UC10(["Approve / Reject Join Request"])
+            UC11(["Complete Service"])
+            UC12(["Cancel Service"])
         end
 
         subgraph "TimeBank"
-            UC13["View TimeBank<br/>Balance"]
-            UC14["Earn Time Credits"]
-            UC15["Spend Time Credits"]
-            UC16["Confirm Transaction<br/>Completion"]
+            UC13(["View TimeBank Balance"])
+            UC14(["Earn Time Credits"])
+            UC15(["Spend Time Credits"])
+            UC16(["Confirm Transaction Completion"])
         end
 
         subgraph "Communication"
-            UC17["Send Chat Message"]
-            UC18["Create Chat Room"]
-            UC19["Comment on Service"]
+            UC17(["Send Chat Message"])
+            UC18(["Create Chat Room"])
+            UC19(["Comment on Service"])
         end
 
         subgraph "Forum"
-            UC20["Create Discussion"]
-            UC21["Create Event"]
-            UC22["Attend / Unattend<br/>Event"]
-            UC23["Comment on<br/>Discussion / Event"]
+            UC20(["Create Discussion"])
+            UC21(["Create Event"])
+            UC22(["Attend / Unattend Event"])
+            UC23(["Comment on Discussion / Event"])
         end
 
         subgraph "Profile & Settings"
-            UC24["View / Edit Profile"]
-            UC25["Upload Profile Picture"]
-            UC26["Manage Interests"]
-            UC27["Update Settings"]
-            UC28["Change Password"]
-            UC29["View Badges"]
+            UC24(["View / Edit Profile"])
+            UC25(["Upload Profile Picture"])
+            UC26(["Manage Interests"])
+            UC27(["Update Settings"])
+            UC28(["Change Password"])
+            UC29(["View Badges"])
         end
 
         subgraph "Rating"
-            UC30["Rate User"]
-            UC31["View User Ratings"]
-        end
-
-        subgraph "Administration"
-            UC32["Manage Users"]
-            UC33["Manage User Roles"]
-            UC34["Adjust TimeBank<br/>Balance"]
-            UC35["View Analytics"]
-            UC36["View Failed<br/>Transactions"]
+            UC30(["Rate User"])
+            UC31(["View User Ratings"])
         end
     end
 
-    Guest(["👤 Guest"])
-    User(["👤 Registered User"])
-    Moderator(["👤 Moderator"])
-    Admin(["👤 Admin"])
-
-    Guest --> UC1
-    Guest --> UC2
-    Guest --> UC5
-    Guest --> UC6
-
-    User --> UC4
-    User --> UC5
-    User --> UC6
-    User --> UC7
-    User --> UC8
-    User --> UC9
-    User --> UC10
-    User --> UC11
-    User --> UC12
-    User --> UC13
-    User --> UC14
-    User --> UC15
-    User --> UC16
-    User --> UC17
-    User --> UC18
-    User --> UC19
-    User --> UC20
-    User --> UC21
-    User --> UC22
-    User --> UC23
-    User --> UC24
-    User --> UC25
-    User --> UC26
-    User --> UC27
-    User --> UC28
-    User --> UC29
-    User --> UC30
-    User --> UC31
-
-    Moderator --> UC32
-    Moderator --> UC33
-    Moderator --> UC35
-    Moderator --> UC36
-
-    Admin --> UC32
-    Admin --> UC33
-    Admin --> UC34
-    Admin --> UC35
-    Admin --> UC36
+    User --- UC4
+    User --- UC5
+    User --- UC7
+    User --- UC8
+    User --- UC9
+    User --- UC10
+    User --- UC11
+    User --- UC12
+    User --- UC13
+    User --- UC14
+    User --- UC15
+    User --- UC16
+    User --- UC17
+    User --- UC18
+    User --- UC19
+    User --- UC20
+    User --- UC21
+    User --- UC22
+    User --- UC23
+    User --- UC24
+    User --- UC25
+    User --- UC26
+    User --- UC27
+    User --- UC28
+    User --- UC29
+    User --- UC30
+    User --- UC31
 ```
+
+### 1.3 Moderator & Admin Use Cases
+
+```mermaid
+graph LR
+    Mod(["🧑 Moderator"])
+    Admin(["🧑 Admin"])
+
+    subgraph "The Hive Platform — Administration"
+        UC32(["Manage Users"])
+        UC33(["Manage User Roles"])
+        UC34(["Adjust TimeBank Balance"])
+        UC35(["View Analytics"])
+        UC36(["View Failed Transactions"])
+    end
+
+    Mod --- UC32
+    Mod --- UC33
+    Mod --- UC35
+    Mod --- UC36
+
+    Admin --- UC32
+    Admin --- UC33
+    Admin --- UC34
+    Admin --- UC35
+    Admin --- UC36
+```
+
 
 ---
 
