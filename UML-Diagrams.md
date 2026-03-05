@@ -10,9 +10,8 @@
    - 4.2 [Service Creation & Matching Flow](#42-service-creation--matching-flow)
    - 4.3 [TimeBank Transaction Flow](#43-timebank-transaction-flow)
 5. [Activity Diagram — Service Exchange Lifecycle](#5-activity-diagram--service-exchange-lifecycle)
-6. [Deployment Diagram](#6-deployment-diagram)
-7. [State Diagram — Service Status](#7-state-diagram--service-status)
-8. [State Diagram — Transaction Status](#8-state-diagram--transaction-status)
+6. [State Diagram — Service Status](#6-state-diagram--service-status)
+8. [State Diagram — Transaction Status](#7-state-diagram--transaction-status)
 
 ---
 
@@ -718,59 +717,7 @@ flowchart TD
 
 ---
 
-## 6. Deployment Diagram
-
-```mermaid
-graph TB
-    subgraph "Client"
-        Browser["🌐 Web Browser<br/>(Any modern browser)"]
-    end
-
-    subgraph "Docker Host (Easypanel)"
-        subgraph "docker-compose"
-            subgraph "Frontend Container"
-                NginxServer["Nginx<br/>Port 80"]
-                StaticFiles["React SPA<br/>(Built static files)"]
-            end
-
-            subgraph "Backend Container"
-                FastAPIServer["FastAPI (Uvicorn)<br/>Port 8000"]
-                PythonRuntime["Python 3.x Runtime"]
-            end
-
-            subgraph "Database Container"
-                MongoServer["MongoDB 7<br/>Port 27017"]
-                MongoVolume[("mongo_data<br/>Persistent Volume")]
-            end
-        end
-    end
-
-    subgraph "External Services"
-        WikidataAPI["Wikidata API<br/>wikidata.org"]
-    end
-
-    subgraph "CI/CD"
-        GitHubRepo["GitHub Repository<br/>SWE-574"]
-        GitHubActions["GitHub Actions<br/>(deploy-easypanel.yml)"]
-    end
-
-    Browser -->|"HTTPS"| NginxServer
-    NginxServer -->|"Serves static files"| StaticFiles
-    NginxServer -->|"Proxy /api/ → :8000"| FastAPIServer
-    FastAPIServer --> PythonRuntime
-    FastAPIServer -->|"Motor async driver"| MongoServer
-    MongoServer --> MongoVolume
-
-    FastAPIServer -.->|"REST API"| WikidataAPI
-
-    GitHubRepo -->|"Push to main"| GitHubActions
-    GitHubActions -->|"Deploy"| NginxServer
-    GitHubActions -->|"Deploy"| FastAPIServer
-```
-
----
-
-## 7. State Diagram — Service Status
+## 6. State Diagram — Service Status
 
 ```mermaid
 stateDiagram-v2
@@ -790,7 +737,7 @@ stateDiagram-v2
 
 ---
 
-## 8. State Diagram — Transaction Status
+## 7. State Diagram — Transaction Status
 
 ```mermaid
 stateDiagram-v2
