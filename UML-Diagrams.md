@@ -25,7 +25,6 @@ graph TB
         subgraph "Authentication"
             UC1["Register"]
             UC2["Login"]
-            UC3["OAuth Login<br/>(Google/GitHub)"]
         end
 
         subgraph "Service Management"
@@ -90,7 +89,6 @@ graph TB
 
     Guest --> UC1
     Guest --> UC2
-    Guest --> UC3
     Guest --> UC5
     Guest --> UC6
 
@@ -160,8 +158,6 @@ classDiagram
         +Boolean show_email
         +Boolean show_location
         +Boolean email_notifications
-        +String oauth_provider
-        +String oauth_provider_id
         +DateTime created_at
         +DateTime updated_at
     }
@@ -456,7 +452,7 @@ graph TB
         APIRoutes["API Routes<br/>(auth, users, services, transactions,<br/>chat, forum, ratings, admin, ...)"]
         Services["Service Layer<br/>(AuthService, UserService,<br/>ServiceService, TransactionService,<br/>ChatService, ForumService, ...)"]
         Models["Pydantic Models<br/>(DTOs / Schemas)"]
-        Security["Security<br/>(JWT, OAuth, RBAC)"]
+        Security["Security<br/>(JWT, RBAC)"]
         Middleware["Middleware<br/>(CORS)"]
     end
 
@@ -466,8 +462,6 @@ graph TB
 
     subgraph "External Services"
         Wikidata["Wikidata API<br/>(Tag Search)"]
-        Google["Google OAuth"]
-        GitHub["GitHub OAuth"]
     end
 
     Browser --> Nginx
@@ -487,8 +481,6 @@ graph TB
 
     Security -->|"JWT verification"| MongoDB
     Services -->|"HTTP"| Wikidata
-    Security -->|"OAuth flow"| Google
-    Security -->|"OAuth flow"| GitHub
 ```
 
 ---
@@ -547,25 +539,6 @@ sequenceDiagram
         F-->>U: Redirect to /dashboard
     end
 
-    Note over U,DB: OAuth Flow (Google/GitHub)
-    U->>F: Click OAuth provider button
-    F->>N: GET /api/auth/oauth/{provider}
-    N->>B: GET /auth/oauth/{provider}
-    B-->>N: {auth_url}
-    N-->>F: OAuth authorization URL
-    F->>U: Redirect to provider
-    U->>U: Authorize on provider
-    U->>F: Callback with auth code
-    F->>N: POST /api/auth/oauth/{provider}/callback
-    N->>B: POST /auth/oauth/{provider}/callback
-    B->>B: Exchange code for token
-    B->>DB: Find or create user
-    DB-->>B: User
-    B->>B: Create JWT token
-    B-->>N: {access_token, user}
-    N-->>F: Token + user data
-    F->>F: Store token
-    F-->>U: Redirect to /dashboard
 ```
 
 ### 4.2 Service Creation & Matching Flow
@@ -774,8 +747,6 @@ graph TB
 
     subgraph "External Services"
         WikidataAPI["Wikidata API<br/>wikidata.org"]
-        GoogleOAuth["Google OAuth<br/>accounts.google.com"]
-        GitHubOAuth["GitHub OAuth<br/>github.com"]
     end
 
     subgraph "CI/CD"
@@ -791,8 +762,6 @@ graph TB
     MongoServer --> MongoVolume
 
     FastAPIServer -.->|"REST API"| WikidataAPI
-    FastAPIServer -.->|"OAuth2"| GoogleOAuth
-    FastAPIServer -.->|"OAuth2"| GitHubOAuth
 
     GitHubRepo -->|"Push to main"| GitHubActions
     GitHubActions -->|"Deploy"| NginxServer
@@ -892,7 +861,7 @@ graph TB
         subgraph "core/ (Infrastructure)"
             Config["config.py<br/>(Settings)"]
             Database["database.py<br/>(Motor Client)"]
-            Security["security.py<br/>(JWT, Hashing)"]
+            Security["security.py<br/>(JWT, Password Hashing)"]
             Auth["auth.py<br/>(Dependencies)"]
             Permissions["permissions.py<br/>(RBAC)"]
         end
