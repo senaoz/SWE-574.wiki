@@ -1,6 +1,6 @@
 # Scenarios
 
-# Mockups
+# Mockups for Mobile
 
 Below are the mockup pages designed with Figma.
 
@@ -96,3 +96,20 @@ Below are the mockup pages designed with Figma.
 <img width="450" height="698" alt="Ekran Resmi 2026-02-23 ÖS 9 16 28" src="https://github.com/user-attachments/assets/864065ed-c515-4b23-a1ce-4c104d59d2c8" />
 
 <img width="445" height="695" alt="Ekran Resmi 2026-02-23 ÖS 9 16 41" src="https://github.com/user-attachments/assets/fac9ef59-4fd2-4a0d-a086-cffab0e9ecc4" />
+
+
+# Mockups for Web
+
+## Non-user screens
+<img width="2192" alt="Frame 1" src="https://github.com/user-attachments/assets/f9e91705-c78c-4e5f-a426-e816a16b251c" />
+
+## User screens
+### Service Listing Page (Dashboard) & Service (Offer or Need) Detail Page & Handshake Modal
+<img width="2192"  alt="Frame 3" src="https://github.com/user-attachments/assets/551e3f5f-aad9-421a-9463-37f8f5369a06" />
+
+### Chat Listing Page & Current User Profile & Admin Panel
+<img width="2192" alt="Frame 2" src="https://github.com/user-attachments/assets/bce69e79-5d13-433e-ad71-466ec3a3cd18" />
+
+## Dark mode support & search bar for services
+<img width="2192"  alt="Frame 4" src="https://github.com/user-attachments/assets/47f56696-8c2f-4823-8f6f-75a3346b649e" />
+
