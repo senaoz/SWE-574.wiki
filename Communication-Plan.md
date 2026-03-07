@@ -13,8 +13,8 @@
 | **GitHub Pull Requests** | Code reviews, technical discussions | All team members | Per feature/fix |
 | **GitHub Wiki** | Meeting notes, elicitation questions, knowledge base | All team members + stakeholders | Updated after each meeting |
 | **GitHub Projects** | Sprint board, task status tracking | All team members | Updated daily |
-| **Team Chat (WhatsApp/Discord)** | Quick questions, coordination, informal updates | All team members | As needed (daily) |
-| **Video Calls (Zoom/Google Meet)** | Weekly syncs, sprint planning, retrospectives | All team members | Weekly |
+| **Team Chat (WhatsApp)** | Quick questions, coordination, informal updates | All team members | As needed (daily) |
+| **Video Calls (Google Meet)** | Weekly syncs, sprint planning, retrospectives | All team members | Weekly |
 | **Email** | Formal communication with instructor/TAs | Communication lead → stakeholders | As needed |
 
 ### 3. Meeting Schedule
