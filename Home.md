@@ -61,7 +61,7 @@ Welcome to the SWE-574 wiki!
 
 | Item | Description |
 |------|-------------|
-| Mobile (PWA) | Progressive Web App or React Native wrapper |
+| Mobile | Android App with Kotlin |
 | Push Notifications | Forum, events, matches, TimeBank, handshake, chat notifications |
 | Recommendations | Tag-based, trending, location-aware, history-driven recommendations |
 | Onboarding | Guided new-user interest selection, popular/trending content |
