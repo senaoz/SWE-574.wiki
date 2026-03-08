@@ -12,7 +12,7 @@
 | **GitHub Issues** | Feature tracking, bug reports, task assignment | All team members | Continuous |
 | **GitHub Pull Requests** | Code reviews, technical discussions | All team members | Per feature/fix |
 | **GitHub Wiki** | Meeting notes, elicitation questions, knowledge base | All team members + stakeholders | Updated after each meeting |
-| **GitHub Projects** | Sprint board, task status tracking | All team members | Updated daily |
+| **[GitHub Projects](https://github.com/users/senaoz/projects/2)** | Sprint board, task status tracking | All team members | Updated daily |
 | **Team Chat (WhatsApp)** | Quick questions, coordination, informal updates | All team members | As needed (daily) |
 | **Video Calls (Google Meet)** | Weekly syncs, sprint planning, retrospectives | All team members | Weekly |
 | **Email** | Formal communication with instructor/TAs | Communication lead → stakeholders | As needed |
@@ -24,7 +24,7 @@
 | Item | Detail |
 |------|--------|
 | Frequency | Weekly |
-| Duration | 45–60 minutes |
+| Duration | 60-75 minutes |
 | Participants | All 4 team members |
 | Format | Video call |
 | Agenda | Progress updates, blockers, upcoming tasks, decisions |
@@ -34,8 +34,8 @@
 
 1. **Check-in** (5 min) — Each member's status (what I did, what I'll do, any blockers)
 2. **Demo** (10 min) — Show completed features (if any)
-3. **Discussion** (20 min) — Design decisions, technical issues, requirement clarifications
-4. **Planning** (15 min) — Assign tasks for the coming week, update GitHub Issues
+3. **Discussion** (30 min) — Design decisions, technical issues, requirement clarifications
+4. **Planning** (25 min) — Assign tasks for the coming week, update GitHub Issues
 5. **Action items** (5 min) — Summarize decisions and next steps
 
 #### 3.2 Ad-Hoc Technical Sessions
