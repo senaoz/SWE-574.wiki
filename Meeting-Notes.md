@@ -2,6 +2,25 @@
 **Participants:** Yusuf Savaş, Ayşenur Ünal, Sena Öz, Kenan Altunbaş  
 
 ## Agenda
+- Presentation Readiness
+- Scenerio trial
+- Milestone Submission Review
+
+## Decisions
+
+- Kenan and Yusuf will be presenters, Sena will watch the customer, Ayşenur will take the notes
+- Next meeting will be held during the Bairam.
+
+## Action Items
+- Issues will be raised for discover refresh, mobile completed services visibility and top right corner button does not trigger review problem by Kenan until 12-Mar.
+- RACI will be filled by Kenan until 9-Mar.
+- Lots ofservices will be created by Ayşenur until 9-Mar.
+- Rating visibility by name issue will be fixed by Sena until 8-Mar.
+
+# Meeting 6: 3-Mar-2026
+**Participants:** Yusuf Savaş, Ayşenur Ünal, Sena Öz, Kenan Altunbaş  
+
+## Agenda
 - Monday Minutes Review
 - Unit Test Addition for PR
 - Scenerio
