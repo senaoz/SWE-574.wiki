@@ -1,6 +1,4 @@
-# Scenarios
-
-## Hive Demo Scenario Script
+# Demo Scenario
 
 Yusuf has been using Hive for a while. He is an active community member with a high rating and a **Helper Hero** badge. One day, while at home, he creates a new offer on the **web platform**:  
 **“Kadıköy Street Photography Walk – 2 Hours.”**  
