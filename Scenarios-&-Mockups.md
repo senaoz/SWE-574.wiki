@@ -1,5 +1,62 @@
 # Scenarios
 
+## Hive Demo Scenario Script
+
+Yusuf has been using Hive for a while. He is an active community member with a high rating and a **Helper Hero** badge. One day, while at home, he creates a new offer on the **web platform**:  
+**“Kadıköy Street Photography Walk – 2 Hours.”**  
+He adds tags like **photography**, **outdoor**, and **community**.  
+
+This part is important, because creating and editing an offer is more comfortable on a larger screen. Writing descriptions, adding details, and managing the post feel more natural on the web interface.  
+
+**[Here we show Yusuf’s offer on the screen with his rating and badge.]**
+
+Kenan has just moved to Istanbul for a new job. He wants to explore the city and meet new people. He hears about Hive, downloads the **mobile app**, signs up, and browses nearby activities on the map.  
+
+This is also intentional: for a new user, discovering nearby opportunities is more natural on a phone, because the experience is more location-based, faster, and always accessible.  
+
+**[Here we show the mobile map and open Yusuf’s offer.]**
+
+Kenan sees Yusuf’s activity, but first he wonders if he can trust him. When he notices Yusuf’s high rating and **Helper Hero** badge, he feels more comfortable and applies to the service.
+
+**Speaker (Kenan):**  
+I’ve always wanted to learn street photography. I’ll bring my phone.
+
+Yusuf sees Kenan’s application on the **web platform** and accepts it.  
+At this stage, web still works well for reviewing requests and managing the service in a more detailed way.  
+
+**[We continue showing the web interface here.]**
+
+But once the service moves from planning to real life, the user need changes.  
+Yusuf cannot carry his laptop everywhere while walking around Kadıköy. Also, user behavior is different on mobile: when people are outside, they need quick access, instant communication, and something they can carry easily. That is why Yusuf continues through the **mobile app**.  
+
+**[Here we switch from web to mobile.]**
+
+Then Yusuf and Kenan use **in-app messaging** to communicate and arrange the meeting easily.  
+This is where the mobile app becomes essential, because a phone is much more practical for on-the-go coordination than a laptop.  
+
+**[Here we show the messages we prepared before.]**
+
+**Speaker (Yusuf):**  
+Hi Kenan, let’s meet in front of Süreyya Opera House at 3 PM.
+
+**Speaker (Kenan):**  
+Perfect, see you there.
+
+They meet in Kadıköy, complete the photography walk, and enjoy a positive community experience.
+
+Finally, Yusuf confirms the completed service on the **web version**, while Kenan confirms it on the **mobile app**.  
+So in this scenario, web and mobile do not repeat the same experience. They support different user needs at different moments of the journey.  
+
+**[Here we show the confirmation flow on both devices.]**
+
+---
+
+## Closing
+
+To conclude, Hive’s mobile app is not just a smaller version of the website.  
+The web platform supports more detailed creation and management, while the mobile app supports real-time, location-based, and on-the-go interaction.  
+
+By combining both, Hive provides a more complete and practical user experience that matches how people actually behave in daily life.
 # Mockups for Mobile
 
 Below are the mockup pages designed with Figma.
