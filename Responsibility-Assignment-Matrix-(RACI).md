@@ -9,17 +9,20 @@
 
 **Team Members Abbr.:**
 
-| Abbr. | Name                  |
-|-------|-----------------------|
-| **SO** | Sena Öz              | 
-| **YS** | Yusuf Savaş          | 
-| **AU** | Ayşe Nur Ünal        | 
-| **KA** | Kenan Onur Altunbaş  | 
+| Item                | Sena | Yusuf | Ayşenur | Kenan |
+|---------------------|------|-------|---------|-------|
+| Backend Development | R    | A     | A       | A     |
+| Web Frontend        | R    | A     | A       | A     |
+| Android Frontend    | A    | R     | C       | C     |
+| Code Reviews        | A    | A     | R       | R     |
+| Mock-ups            | A    | A     | R       | A     |
+| UML Diagrams        | R    | A     | R       | A     |
+| Testing             | A    | A     | R       | R     |
+| Weekly Reports      | I    | I     | I       | R     |
 
 ### Notes
 
-- **Accountability** (A) means the person is the final decision-maker and approver for that task. There should be exactly one accountable person per task.
-- **Responsibility** (R) means the person performs the work. Multiple people can be responsible.
-- Roles are guidelines — in a small team of 4, flexibility and cross-functional collaboration are essential.
-- If a team member is unavailable, their accountable tasks should be temporarily reassigned by the All members.
-- This matrix should be reviewed and updated at each milestone retrospective.
+- **Accountability (A)** means the person is the decision-maker and final approver for that task.
+- **Responsibility (R)** means the person performs the work. Multiple people can be responsible.
+- **Consulted (C)** means the person provides input, expertise, or feedback before the task is completed.
+- **Informed (I)** means the person is kept updated on the progress or outcome of the task.
