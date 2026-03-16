@@ -127,3 +127,53 @@
   - Unit test beklentisi (en azından kritik akışlar)
 - “PR becerilerim olması gerekiyor” → PR açıklaması, scope yönetimi, küçük commit’ler.
 - **UNIT TESTs** is must!
+
+## Week 5 — 9 March
+
+### Presentation
+---
+
+## Week 6 — 16 March
+
+### Bizim gruba konuşması
+
+#### AI ile çalışma ve ekip içi kontrol
+- AI ile çalışırken işler bir noktadan sonra kontrolümüzden çıkabilir.
+- Evet, herkesin kendine özgü bir rolü var; ancak bir süre sonra takım üyeleri birbirinin ne yaptığını tam olarak bilmiyor olabilir.
+
+#### PR mantığı ???
+- PR'ı nasıl açıyoruz?
+
+#### Milestone
+- “Bir dahaki milestone ne zaman?”
+- “Milestone’larımız neler?”
+- Milestone’ların net bir mantığı olmalı.
+- Her milestone:
+  - belirli bir tarihe sahip olmalı,
+  - belirli deliverable'lar içermeli.
+
+#### Recommendation algorithm planning
+- Recommendation algorithm için yapılması gereken çok fazla şey var.
+- İçinde birden fazla milestone barındırıyor.
+- Bu yüzden belirli bir tarihe kadar çalışır bir hale gelmesi gerekiyor.
+- Bunun için:
+  - MVP tanımı yapılmalı,
+  - net bir senaryo belirlenmeli,
+  - data cleaning yapılmalı,
+  - mock data yeterince zengin hale getirilmeli.
+
+#### Issue ve milestone ilişkisi
+- Milestone açıp bazı issue’ları o milestone’a bağlamalıyım.
+- Eğer işler yetişmezse şunları açıkça gösterebilmeliyim:
+  - neden tamamlanmadı,
+  - ne kadarı tamamlandı,
+  - kalan kısmı nasıl kurtaracağız.
+- Buradaki temel konu **planlama**.
+
+#### Deadline discipline
+- Kendimize koyduğumuz deadline’ları aşmamamız gerekiyor.
+- Eğer risk varsa bunu önceden milestone ve plan üzerinden görünür hale getirmeliyiz.
+
+#### Roadmap feedback
+- Roadmap beğenilmedi.
+- Daha mantıklı, tarih bazlı, deliverable odaklı ve gerçekçi bir roadmap hazırlanması gerekiyor.
