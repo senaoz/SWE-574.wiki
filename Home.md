@@ -21,7 +21,7 @@ Welcome to the SWE-574 wiki!
 |----|-----------------------|--------------------------------|
 | 1  | Sena Öz               |                                |
 | 2  | Yusuf Savaş           |                                |
-| 3  | Ayşe Nur Ünal         |                                |
+| 3  | Ayşenur Ünal         |                                |
 | 4  | Kenan Onur Altunbaş   |                                |
 
 ### 3. Tech Stack
