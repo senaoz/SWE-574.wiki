@@ -1,4 +1,40 @@
-# Meeting 6: 3-Mar-2026
+# Meeting 8: 17-Mar-2026
+**Participants:** Ayşenur Ünal, Sena Öz, Kenan Altunbaş  
+
+## Agenda
+- Mobile App
+- Roadmap
+
+## Decisions
+- New milestones are created.
+- Issues will be redistributed.
+
+## Action Items
+- Issues will be redistributed by Sena until 17-Mar.
+- Open PR reviews will be completed by Ayşenur and Kenan until 17-Mar.
+- Issues will be raised for mobile app by all team until 18-Mar.
+
+# Meeting 8: 14-Mar-2026
+**Participants:** Yusuf Savaş, Ayşenur Ünal, Sena Öz, Kenan Altunbaş  
+
+## Agenda
+- Presentation Review
+- Search Bar enhancement
+- PR Reviews
+- Mobile App
+- Roadmap
+
+## Decisions
+
+- Code related issue will be distributed among the team.
+
+## Action Items
+- Open PR's will be reviewed by Ayşenur and Kenan until 16-Mar.
+- Searchbar design will be made by Ayşenur until 18-Mar.
+- Issues will be raised for mobile app by all team until 18-Mar.
+
+
+# Meeting 7: 3-Mar-2026
 **Participants:** Yusuf Savaş, Ayşenur Ünal, Sena Öz, Kenan Altunbaş  
 
 ## Agenda
@@ -9,7 +45,7 @@
 ## Decisions
 
 - Kenan and Yusuf will be presenters, Sena will watch the customer, Ayşenur will take the notes
-- Next meeting will be held during the Bairam.
+- Next meeting will be on Saturday.
 
 ## Action Items
 - Issues will be raised for discover refresh, mobile completed services visibility and top right corner button does not trigger review problem by Kenan until 12-Mar.
