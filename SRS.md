@@ -361,6 +361,19 @@ Each requirement is labeled FR–X for traceability and verification purposes.
 - FR-17.2 The mobile app shall support Deep Linking to allow users to navigate directly to specific service posts or user profiles from external links or notifications.
 - FR-17.3 The app shall support the Android Share Sheet to generate and distribute unique URLs for Offers and Needs.
 
+**FR–18: Personalized Recommendation System**
+
+- FR–18.1: The system shall recommend Offers and Needs based on the semantic tags matching the user's registered interest tags.
+- FR–18.2: The system shall incorporate the following activity signals into recommendations: tags from the user's completed exchanges, saved posts, and posts the user has applied to.
+- FR–18.3: The system shall factor in geographic proximity, prioritizing nearby posts for location-based services.
+- FR–18.4: The system shall display a "Recommended for You" section on the main discovery page, ranked by relevance score and distinct from the default map/list view.
+- FR–18.5: The system shall apply a recency factor so that newer posts rank higher than older posts with equal relevance.
+- FR–18.6: For new users with no activity history, the system shall fall back to registration interest tags and proximity as the only recommendation signals.
+- FR–18.7: The system shall exclude from recommendations any posts that are Full, created by the viewing user, or already applied to/saved by them.
+- FR–18.8: Each recommended card shall display a short label explaining why it was suggested (e.g., "Based on your interests", "Popular near you").
+- FR–18.9: The recommendation engine shall rely solely on internal platform data; no third-party tracking or profiling services shall be used.
+
+
 ### 3.2 Non-Functional Requirements
 
 #### 3.2.1 Performance
