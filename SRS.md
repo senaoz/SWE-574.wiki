@@ -301,6 +301,10 @@ Each requirement is labeled FR–X for traceability and verification purposes.
 - FR–10.3 Comments shall be publicly visible on profiles.
 - FR–10.4 The system shall allow users to provide a numerical rating (1 to 5 stars) alongside their written comment after a confirmed exchange is completed.
 - FR–10.5 The average rating score shall be displayed on the user's public profile and near to the username.
+- FR–10.6 The system shall provide a set of predefined feedback labels (e.g., Helpful, Kind, Punctual, Communicative, Skilled) that users may optionally select when leaving a comment after a completed exchange. A maximum of 5 labels may be selected per feedback submission.
+- FR–10.7 Selected feedback labels shall be displayed alongside the written comment and rating on the recipient's public profile.
+- FR–10.8 Users shall be able to attach up to 3 images to a feedback submission. Images shall be validated for file type and size before upload.
+- FR–10.9 Attached feedback images shall be displayed in a gallery format alongside the comment, rating, and labels on the recipient's public profile.
 
 **FR–11: Reporting and Moderation**
 
