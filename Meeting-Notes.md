@@ -1,3 +1,45 @@
+# Meeting 10: 28-Mar-2026
+**Participants:** Yusuf Savaş, Ayşenur Ünal, Sena Öz, Kenan Altunbaş
+
+## Agenda
+- Closed PRs Review Since Last Meeting
+- Recommendation Feature Review
+- Forum & Community Feature Discussion
+- New Issues Review
+- Mock Data
+
+## Decisions
+- Recommendation feature is on track; will be ready for Monday's class presentation.
+- Forum and community milestone is created; design and requirements work will begin.
+- Mock data will be expanded to better support testing.
+
+## Action Items
+- Recommendation PR will be opened by Ayşenur until 28-Mar.
+- Recommendation PR will be reviewed by Kenan until 28-Mar.
+- SRS and design for forum & community features will be prepared by Kenan until next meeting.
+- Mock data will be increased by Yusuf until next meeting.
+
+# Meeting 9: 24-Mar-2026
+**Participants:** Yusuf Savaş, Ayşenur Ünal, Sena Öz, Kenan Altunbaş
+
+## Agenda
+- Mobile App Progress Review
+- Open Issue Status
+- Search Bar Update
+- Milestone Planning
+
+## Decisions
+- Mobile app issues from previous sprint are reviewed; blocking issues will be prioritized.
+- Search bar enhancement design will be finalized this week.
+- New milestone will be created for post-presentation features.
+
+## Action Items
+- Open mobile app issues will be reviewed and updated by Yusuf until 25-Mar.
+- Search bar design will be finalized and PR will be raised by Sena until 26-Mar.
+- Milestone for next phase will be created by Sena until 25-Mar.
+- Remaining open issues from Milestone #1 will be reviewed and closed or carried over by Kenan until 25-Mar.
+
+
 # Meeting 8: 17-Mar-2026
 **Participants:** Ayşenur Ünal, Sena Öz, Kenan Altunbaş  
 
