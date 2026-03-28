@@ -177,3 +177,23 @@
 #### Roadmap feedback
 - Roadmap beğenilmedi.
 - Daha mantıklı, tarih bazlı, deliverable odaklı ve gerçekçi bir roadmap hazırlanması gerekiyor.
+
+## Week 7 — 23 March
+
+### User experience ve son hafta değerlendirmesi
+- Hocanın sorusu üzerine, son hafta boyunca **user experience’i geliştirmek için neler yapıldığını** konuştuk.
+- Yapılan geliştirmeler ve ekip içindeki katkılar üzerinden geçildi.
+
+### PR ve kod inceleme
+- Herkesin açtığı PR’lar ve yazdığı kodlar rastgele incelendi.
+- Amaç, herkes yazdığı kodun ne olduğunu biliyor mu?
+
+### Recommendation system beklentisi
+- Hoca, **önümüzdeki hafta recommendation sisteminin çalıştığını görmek istediğini** açıkça söyledi.
+- Yani artık bu konunun sadece fikir veya plan seviyesinde değil, **gösterilebilir bir çıktı** seviyesinde olması bekleniyor.
+
+### Milestone ve risk yönetimi
+- Oluşturduğumuz milestone’ların deadline’ına yetişemezsek ne yapacağımızı da düşünmemiz gerektiği konuşuldu.
+- Bu noktada hocanın özellikle vurguladığı konu:
+  - her zaman bir **backup plan / plan B** olması gerektiği,
+  - riskli işlerin tek bir senaryoya bağlı bırakılmaması gerektiği oldu.
