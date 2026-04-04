@@ -352,6 +352,8 @@ Each requirement is labeled FR–X for traceability and verification purposes.
 - FR–15.3 Events tab shall allow users to create event posts with title, description, date/time, optional location (approximate or remote), and tags.
 - FR–15.4 Forum posts and comments shall be moderated by the same reporting and moderation tools defined in FR–11.
 - FR–15.5 Forum lists default ordering shall be by recency; users may filter by tag.
+- FR–15.6 Users shall be able to upvote forum posts and comments. Each user may cast and withdraw at most one upvote per item.
+- FR–15.7 Upvote counts shall be publicly displayed. Discussion listings shall support sorting by upvote count; Event listings shall default to chronological ordering by event date.
 
 ** FR–16: User Interaction Features**
 
@@ -377,6 +379,13 @@ Each requirement is labeled FR–X for traceability and verification purposes.
 - FR–18.8: Each recommended card shall display a short label explaining why it was suggested (e.g., "Based on your interests", "Popular near you").
 - FR–18.9: The recommendation engine shall rely solely on internal platform data; no third-party tracking or profiling services shall be used.
 
+**FR–19: Communities**
+
+- FR–19.1 The system shall allow users to submit community creation requests with a name, description, and tags. Admins shall approve or reject these requests.
+- FR–19.2 All community pages and their content shall be visible to all users.
+- FR–19.3 Authenticated users shall be able to join communities. Joining adds a community badge to the user's profile and includes that community's content in their feed.
+- FR–19.4 When creating an Offer, Need, or Forum post, users shall be optionally prompted to share it to one or more communities. Sharing to 2 or more communities shall award the "Bridge Builder" badge.
+- FR–19.5 A community page shall display all associated Offers, Needs, and Forum posts in a unified feed, ordered by recency.
 
 ### 3.2 Non-Functional Requirements
 
