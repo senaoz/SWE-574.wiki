@@ -37,9 +37,9 @@ Welcome to the SWE-574 wiki!
 | Infrastructure | Docker, Nginx, GitHub Actions, Easypanel           |
 | External APIs  | Wikidata (tag search)                              |
 
-### 4. Milestones & Timeline
+### 4. Timeline
 
-#### Milestone 1 — 9 March 2026
+#### Customer Presentation 1 — 9 March 2026
 
 | Phase | Period | Activities |
 |-------|--------|------------|
@@ -48,7 +48,7 @@ Welcome to the SWE-574 wiki!
 | **Core Implementation** | Week 3–5 (Feb 17 – Mar 9) | Project scaffolding, Docker setup, CI/CD pipeline, authentication (register/login), user profiles, service CRUD, TimeBank core |
 | **M1 Deliverables** | Mar 9 | Software design document, deployed application, initial feature set, M1 report |
 
-#### Milestone 2 — 13 April 2026
+#### Customer Presentation 2 — 13 April 2026
 
 | Phase | Period | Activities |
 |-------|--------|------------|
