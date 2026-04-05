@@ -1,3 +1,27 @@
+# Meeting 11: 05-Apr-2026
+**Participants:** Yusuf Savaş, Ayşenur Ünal, Sena Öz, Kenan Altunbaş
+
+## Agenda
+- Recommendation Feature Upgrades and New User Strategy
+- Rating System Optimization
+- Issue Review & Prioritization
+- Ownership/UI Issues: Personal Ratings on Web Version
+- Milestone Planning: Code Readiness for Presentation #2
+
+## Decisions
+- All active issues were reviewed, and minor prioritization changes were applied to align with the upcoming presentation.
+- A new strategy for handling recommendations for newcomers was established to improve the initial user experience.
+- The rating system logic will be refined to handle data more effectively.
+- The specific issue regarding users seeing/managing their own ratings on the web version will be addressed in the current sprint.
+- The team committed to completing all remaining tasks under the "Code Readiness for Presentation #2" milestone.
+
+## Action Items
+- Recommendation-related features will be completed and closed by **Ayşenur** until **06-Apr**.
+- Open Android issues will be fixed and closed by **Yusuf** until **08-Apr**.
+- Frontend testing implementation will be handled by **Sena** until **11-Apr**.
+- Mobile notification system will be developed by **Kenan** until **11-Apr**.
+- All team members will finalize their respective tasks for the **"Code Readiness for Presentation #2"** milestone by the next deadline.
+
 # Meeting 10: 28-Mar-2026
 **Participants:** Yusuf Savaş, Ayşenur Ünal, Sena Öz, Kenan Altunbaş
 
