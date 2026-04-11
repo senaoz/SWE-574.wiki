@@ -197,3 +197,55 @@
 - Bu noktada hocanın özellikle vurguladığı konu:
   - her zaman bir **backup plan / plan B** olması gerektiği,
   - riskli işlerin tek bir senaryoya bağlı bırakılmaması gerektiği oldu.
+
+## Week 8 — 30 March
+
+### Planlama ve tracking odağı
+- Bu derste öğrenmemiz gereken temel konulardan birinin yalnızca kod yazmak değil, aynı zamanda **planlama** ve **tracking** süreçlerini doğru yürütmek olduğu vurgulandı.
+- Proje sürecinde yapılan işlerin nasıl takip edildiği ve bu ilerlemenin nasıl görünür hale getirildiği üzerinde duruldu.
+
+### PR review yaklaşımı
+- PR review yapılırken yalnızca kodun çalışıp çalışmadığına bakmanın yeterli olmadığı konuşuldu.
+- İnceleme sırasında özellikle şu noktaların kontrol edilmesi gerektiği vurgulandı:
+  - yapılan değişikliğin **PR description ile uyumlu olup olmadığı**,
+  - kodun gerçekten anlatılan işi yapıp yapmadığı,
+  - katkıyı yapan kişinin yazdığı kodu anlayıp anlamadığı.
+- Sadece Copilot veya başka AI araçlarına sormanın yeterli olmadığı, yazılan kodun mutlaka anlaşılması ve doğrulanması gerektiği belirtildi.
+
+### PR’larda unit test beklentisi
+- Açılan PR’ların yalnızca implementasyonu değil, mümkün olan durumlarda **unit testleri** de içermesi gerektiği konuşuldu.
+- Bunun hem kod kalitesi hem de review sürecinin sağlıklı ilerlemesi açısından önemli olduğu vurgulandı.
+
+### Milestone ve issue tracking
+- Milestone’lar ve issue’lar üzerinden tracking yapılıyor olsa da bunun tek başına yeterli olmadığı belirtildi.
+- Özellikle issue atanan kişilerin gerçekten ilerleme kaydedip kaydetmediğinin nasıl takip edileceği sorusu öne çıktı.
+- Yani tracking sadece planlanan işleri listelemek değil, bu işlerin aktif olarak ilerleyip ilerlemediğini de görünür kılmak anlamına geliyor.
+
+## Week 9 — 6 April
+
+### Mobil tarafın güçlendirilmesi
+- Projenin **mobil feature’larla daha güçlü şekilde desteklenmesi** gerektiği konuşuldu.
+- Mobil tarafın ikincil bir alan gibi kalmaması, ürün deneyiminin görünür bir parçası haline gelmesi gerektiği vurgulandı.
+
+### Feedback mekanizmasının önemi
+- Sistemdeki **feedback** kısmının daha güçlü olması gerektiği belirtildi.
+- Kullanıcı deneyimini ve etkileşimi daha iyi yansıtan bir yapı kurulmasının önemli olduğu konuşuldu.
+
+### Ortam ve deneyimin yansıtılması
+- Platformun sunduğu ortamın ve kullanıcıya verdiği deneyimin daha iyi yansıtılması gerektiği ifade edildi.
+- Yani sistemin sadece teknik olarak çalışması değil, aynı zamanda kullanıcı açısından güçlü ve anlaşılır bir deneyim sunması bekleniyor.
+
+### Mobil cihazlar için medya desteği
+- Resim ve video gibi içeriklerin özellikle **mobil cihazlar açısından oldukça olası ve önemli kullanım alanları** olduğu konuşuldu.
+- Bu nedenle medya destekli etkileşimlerin mobil kullanım senaryoları içinde düşünülmesi gerektiği belirtildi.
+
+### Tarih bilgisi ve tracking özellikleri
+- Sisteme **tarih bilgisi** ve **tracking özellikleri** eklenmesinin faydalı olacağı konuşuldu.
+- Takip edilmesi değerli olabilecek bazı noktalar şunlar olarak düşünüldü:
+  - hangi tür aktivitelerin ne zaman gerçekleştiği,
+  - hangi içerik veya aksiyonların daha çok ilgi gördüğü,
+  - hangi alanların neredeyse hiç rağbet görmediği.
+- Bu tür bilgilerin daha anlaşılır hale gelmesi için:
+  - grafikler,
+  - timeline yapıları,
+  - ve benzeri görsel tracking mekanizmaları kullanılabileceği belirtildi.
