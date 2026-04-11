@@ -1,3 +1,28 @@
+# Meeting 12: 11-Apr-2026
+**Participants:** Yusuf Savaş, Ayşenur Ünal, Sena Öz, Kenan Altunbaş
+
+## Agenda
+- Presentation #2 Content Strategy & Feature Selection
+- Gap Analysis: Essential Missing Components
+- Technical Fixes (Event System & Mobile PRs)
+- Service Example Brainstorming
+- Moodle Submission & Documentation Prep
+
+## Decisions
+- The following four main features will be demonstrated in Presentation #2: Recommendation System, Feedback with Images, Group Chat, and Event Features.
+- The event editing flow on the mobile side will be restructured.
+- The team will brainstorm a general "service example," and this concept will be clarified in the presentation.
+- All tests will be reviewed, and existing bugs will be fixed as soon as possible.
+
+## Action Items
+- Open mobile PR (Pull Request) issues will be resolved by the end of today – **Yusuf** (Deadline: **11-Apr**)
+- The feedback model and image upload flow will be retested today – **Kenan & Ayşenur** (Deadline: **11-Apr**)
+- All remaining bugs will be fixed – **Sena** (Deadline: **11-Apr**)
+- The agreed "Service Example" will be documented – **Kenan** (Deadline: **12-Apr**)
+- All existing test cases and their coverage will be reviewed – **Ayşenur** (Deadline: **12-Apr**)
+- The Event Attend issue will be fixed – **Kenan** (Deadline: **12-Apr**)
+- A first draft of the report for submission will be prepared – **Sena** (Deadline: **12-Apr**)
+
 # Meeting 11: 05-Apr-2026
 **Participants:** Yusuf Savaş, Ayşenur Ünal, Sena Öz, Kenan Altunbaş
 
