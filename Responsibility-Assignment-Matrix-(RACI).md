@@ -13,7 +13,7 @@
 |---------------------|------|-------|---------|-------|
 | Backend Development | R    | A     | A       | A     |
 | Web Frontend        | R    | A     | A       | A     |
-| Android Frontend    | A    | R     | C       | C     |
+| Android Frontend    | A    | R     | A       | A     |
 | Code Reviews        | A    | A     | R       | R     |
 | Mock-ups            | A    | A     | R       | A     |
 | UML Diagrams        | R    | A     | R       | A     |
