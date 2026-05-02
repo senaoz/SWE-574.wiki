@@ -1,3 +1,86 @@
+# Meeting 15: 01-May-2026
+
+**Participants:** Yusuf Savaş, Ayşenur Ünal, Sena Öz, Kenan Altunbaş
+
+## Agenda
+- Mobile Chat Enhancements (Read Receipts, Unread Counts, Participant Management)
+- Advanced Service Features (Capacity Warning, Status Indicators)
+- Mobile UI Polish (Padding, Status Bar Awareness)
+- Community Creation Features (Cover & Avatar Images)
+- Badge System Implementation
+
+## Decisions
+- Chat functionality will be enhanced with read receipt tracking and unread message count display.
+- Service pages will include capacity warnings and status bar indicators to inform users.
+- Community creation flow will support cover image and avatar uploads for better visual representation.
+- Discussion and event creation will include community selection and integration.
+- New badge system encouraging community participation will be implemented.
+- Mobile UI will be refined with proper status bar padding and back navigation handling.
+
+## Action Items
+- Implement read receipts and unread message count tracking in chat – **Yusuf** (Deadline: **01-May**)
+- Add service capacity warnings and status indicators to detail pages – **Kenan** (Deadline: **02-May**)
+- Enhance community creation with image uploads for cover and avatar – **Yusuf** (Deadline: **01-May**)
+- Create discussion and event creation screens with community selection – **Yusuf** (Deadline: **01-May**)
+- Implement enhanced search functionality with improved tokenization – **Sena** (Deadline: **02-May**)
+- Design and implement new community engagement badges – **Kenan** (Deadline: **02-May**)
+- Add map UI improvements including button positioning fixes – **Kenan** (Deadline: **02-May**)
+- Add recommendation feature to mobile application – **Yusuf** (Deadline: **02-May**)
+
+# Meeting 14: 28-Apr-2026
+
+**Participants:** Yusuf Savaş, Ayşenur Ünal, Sena Öz, Kenan Altunbaş
+
+## Agenda
+- Mobile Navigation Refactor & Bottom Navigation Integration
+- Map Screen UI Improvements (Filter Sheet, Content Scale)
+- GitHub Actions Workflow for APK Builds
+- Search Functionality Enhancement
+- Community Feature Expansion (Discovery & Engagement)
+
+## Decisions
+- Mobile navigation will be completely refactored with BottomNav integration for improved user experience.
+- Map screen functionality will be enhanced with loading overlays and improved filter options.
+- Automated GitHub Actions workflow for APK building and uploading will accelerate mobile release cycle.
+- Search functionality will be upgraded with tokenized query handling for better accuracy.
+- Service detail screens will include status bars and enhanced comment display with user profile pictures.
+
+## Action Items
+- Complete mobile navigation refactor with BottomNav integration – **Yusuf** (Deadline: **28-Apr**)
+- Enhance MapScreen with loading overlays, filter improvements, and back navigation – **Yusuf** (Deadline: **28-Apr**)
+- Set up automated APK build and upload workflow in GitHub Actions – **Yusuf** (Deadline: **29-Apr**)
+- Implement tokenized search functionality with improved matching logic – **Sena** (Deadline: **02-May**)
+- Enhance ServiceDetailScreen with status bar, long date formatting, and location clickability – **Yusuf** (Deadline: **28-Apr**)
+- Add community members API and DTOs for community-related features – **Ayşenur** (Deadline: **29-Apr**)
+
+
+# Meeting 13: 25-Apr-2026
+
+**Participants:** Yusuf Savaş, Ayşenur Ünal, Sena Öz, Kenan Altunbaş
+
+## Agenda
+- Mobile Communities Feature Completion
+- Chat Functionality Enhancements (Group Chat, Search)
+- Test Coverage & Frontend Unit Tests
+- Community Association with Events & Discussions
+- Documentation & PR Standards Implementation
+
+## Decisions
+- Mobile communities feature will be finalized with avatar and cover image support integrated into ProfileScreen.
+- Group chat functionality with participant search and UI improvements will be the focus for next sprint.
+- Frontend unit tests for utils, components, and contexts have been identified as a priority.
+- Community association with events and discussions will provide richer content relationships.
+- PR template documentation will establish consistent contribution standards.
+
+## Action Items
+- Complete mobile communities feature with ProfileScreen integration – **Yusuf** (Deadline: **27-Apr**)
+- Implement group chat with user search API and participant management – **Yusuf** (Deadline: **28-Apr**)
+- Add comprehensive frontend unit tests for all utility functions and components – **Sena** (Deadline: **29-Apr**)
+- Associate communities with events and discussions for enhanced user engagement – **Sena** (Deadline: **29-Apr**)
+- Review and standardize PR template for all future contributions – **Yusuf** (Deadline: **28-Apr**)
+- Verify chat room UI fixes and message preview functionality – **Ayşenur** (Deadline: **28-Apr**)
+
+
 # Meeting 12: 11-Apr-2026
 **Participants:** Yusuf Savaş, Ayşenur Ünal, Sena Öz, Kenan Altunbaş
 
