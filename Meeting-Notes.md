@@ -1,3 +1,34 @@
+
+# Meeting 16: 05-May-2026
+
+**Participants:** Yusuf Savaş, Ayşenur Ünal, Sena Öz, Kenan Altunbaş
+
+## Agenda
+- Mobile Chat Enhancement & Padding Handling
+- Advanced Search & Community Features
+- Bug Fixes & P1 Priority Issues
+- Badge Display & Profile Tab Refinements
+- Codecov Integration for Testing Coverage
+
+## Decisions
+- Mobile chat screens (ChatScreen, ChatRoomScreen) will implement proper bottom padding handling for improved layout consistency.
+- Advanced tokenized search functionality will be enhanced for better community and service discovery.
+- P1 bugs in web frontend will be addressed including profile settings, password validation, and tag filtering.
+- Badge display system will be integrated with UI improvements across profile tabs.
+- Codecov coverage reporting will be added for both backend and frontend to track testing coverage.
+- Community banners and member visibility will be enhanced with better visual representation.
+
+## Action Items
+- Refactor chat screen padding to handle navigation bar height properly – **Yusuf** (Deadline: **05-May**)
+- Implement advanced search with improved tokenization and query matching – **Sena** (Deadline: **02-May**)
+- Fix P1 web frontend bugs (settings, password, tag filter, upvote counts) – **Sena** (Deadline: **07-May**)
+- Enhance badge display components and profile tab UI details – **Sena** (Deadline: **08-May**)
+- Set up Codecov integration for code coverage tracking – **Sena** (Deadline: **08-May**)
+- Enhance community banners and improve member visibility in community pages – **Ayşenur** (Deadline: **02-May**)
+- Add regression tests for new badge system implementations – **Ayşenur** (Deadline: **03-May**)
+
+
+
 # Meeting 15: 01-May-2026
 
 **Participants:** Yusuf Savaş, Ayşenur Ünal, Sena Öz, Kenan Altunbaş
